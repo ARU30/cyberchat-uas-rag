@@ -1,0 +1,206 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 3738 >>
+stream
+BT
+/F1 10 Tf
+48 760 Td
+14 TL
+/F2 10.5 Tf (JURNAL ANALISIS TREN RANSOMWARE PEMERASAN GANDA DAN STRATEGI BACKUP 3-2-1-1-0) Tj
+T* /F2 10.5 Tf (\(2025-2026\)) Tj
+T* /F1 10 Tf (------------------------------------------------------------------------------) Tj
+T* /F1 10 Tf (Jurnal Ketahanan Siber Nasional \(JKSN\) | Vol. 8, No. 1, Januari 2026, hlm. 1-12 |) Tj
+T* /F1 10 Tf (Penulis: A. Pratama, R. Wijaya, & S. Hartono | Cakupan: Nasional & Internasional |) Tj
+T* /F1 10 Tf (Kode: J01) Tj
+T* /F1 10 Tf (==============================================================================) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## ABSTRAK) Tj
+T* /F1 10 Tf (Jurnal ini menganalisis eskalasi serangan ransomware modern yang bergeser dari) Tj
+T* /F1 10 Tf (enkripsi berkas konvensional menuju pemerasan ganda \(double extortion\) dan pemerasan) Tj
+T* /F1 10 Tf (tiga lapis \(triple extortion\) di Indonesia dan tingkat global, termasuk peran BSSN,) Tj
+T* /F1 10 Tf (strategi cadangan data immutable 3-2-1-1-0, serta kewajiban pelaporan insiden 3x24) Tj
+T* /F1 10 Tf (jam sesuai UU Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi \(UU PDP\).) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (Penelitian ini mengkaji secara sistematis perkembangan berita insiden keamanan siber) Tj
+T* /F1 10 Tf (nasional & internasional sepanjang periode 2025-2026 melalui pendekatan studi) Tj
+T* /F1 10 Tf (dokumenter lintas buletin advisori internasional \(The Hacker News, BleepingComputer,) Tj
+T* /F1 10 Tf (SecurityWeek, Dark Reading, CISA KEV, SANS ISC\) dan pemantauan keamanan siber) Tj
+T* /F1 10 Tf (nasional Indonesia \(BSSN, CSIRT sektoral, CNN Indonesia Teknologi, CNBC Indonesia) Tj
+T* /F1 10 Tf (Tech, Antara Tekno, detikInet\). Hasil kajian merumuskan pemetaan taktik penyerang) Tj
+T* /F1 10 Tf (\(TTPs\), indikator kompromi dini \(IoC/IoA\) untuk tim SOC/SIEM, serta kerangka) Tj
+T* /F1 10 Tf (mitigasi defensif berbasis risiko yang dapat langsung diterapkan oleh praktisi,) Tj
+T* /F1 10 Tf (organisasi publik, maupun sektor swasta.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (Kata Kunci: Keamanan Siber, Nasional & Internasional, J01, Mitigasi Defensif, Berita) Tj
+T* /F1 10 Tf (Insiden 2025-2026) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## 1. PENDAHULUAN DAN LANSKAP ANCAMAN) Tj
+T* /F1 10 Tf (Transformasi digital yang semakin luas di sektor pemerintahan, keuangan, kesehatan,) Tj
+T* /F1 10 Tf (telekomunikasi, dan ekonomi digital mendorong peningkatan drastis permukaan serangan) Tj
+T* /F1 10 Tf (\(attack surface\). Berita keamanan siber aktual selama 2025 hingga 2026) Tj
+T* /F1 10 Tf (memperlihatkan percepatan siklus eksploitasi kerentanan serta profesionalisasi) Tj
+T* /F1 10 Tf (ekosistem kejahatan siber berbasis layanan \(cybercrime-as-a-service\). Organisasi) Tj
+T* /F1 10 Tf (tidak lagi cukup mengandalkan pertahanan perimeter tradisional semata, melainkan) Tj
+T* /F1 10 Tf (membutuhkan pemantauan intelijen ancaman \(threat intelligence\) berkelanjutan yang) Tj
+T* /F1 10 Tf (diterjemahkan langsung ke dalam kontrol teknis dan prosedur tanggap insiden.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (Fokus utama artikel jurnal J01 ini adalah membedah dinamika insiden pada topik) Tj
+T* /F1 10 Tf (Jurnal Analisis Tren Ransomware Pemerasan Ganda dan Strategi Backup 3-2-1-1-0) Tj
+T* /F1 10 Tf (\(2025-2026\), mengevaluasi akar penyebab kegagalan pertahanan yang berulang pada) Tj
+T* /F1 10 Tf (kasus nyata, serta menyusun panduan mitigasi terukur yang selaras dengan standar) Tj
+T* /F1 10 Tf (internasional dan regulasi keamanan siber di Indonesia.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## 2. METODOLOGI KAJIAN DAN TEMUAN INSIDEN UTAMA) Tj
+T* /F1 10 Tf (Analisis dilakukan dengan menghimpun laporan insiden terverifikasi, catatan) Tj
+T* /F1 8.5 Tf (Halaman 1 dari 3) Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 3785 >>
+stream
+BT
+/F1 10 Tf
+48 760 Td
+14 TL
+/F1 10 Tf (kerentanan \(CVE\), serta pedoman operasional tanggap insiden sepanjang 2025-2026.) Tj
+T* /F1 10 Tf (Temuan empiris utama yang teridentifikasi adalah sebagai berikut:) Tj
+T* /F1 10 Tf (- Kelompok ransomware-as-a-service \(RaaS\) seperti LockBit, RansomHub, Akira, dan) Tj
+T* /F1 10 Tf (Cl0p mendominasi pemberitaan insiden global sepanjang 2025-2026 dengan modus) Tj
+T* /F1 10 Tf (eksfiltrasi data sensitif sebelum mengenkripsi server.) Tj
+T* /F1 10 Tf (- Pada teknik double extortion, korban diancam dua kali: sistem operasional) Tj
+T* /F1 10 Tf (dilumpuhkan melalui enkripsi dan data curian diancam akan dipublikasikan di situs) Tj
+T* /F1 10 Tf (kebocoran \(leak site\) jika tebusan tidak dibayar.) Tj
+T* /F1 10 Tf (- Pada teknik triple extortion, pelaku turut menghubungi pelanggan, mitra bisnis,) Tj
+T* /F1 10 Tf (atau melakukan serangan DDoS terhadap situs korban guna memperbesar tekanan) Tj
+T* /F1 10 Tf (psikologis dan finansial.) Tj
+T* /F1 10 Tf (- Di Indonesia, layanan publik, rumah sakit, sektor pendidikan, dan perusahaan) Tj
+T* /F1 10 Tf (swasta menghadapi risiko tinggi akibat port RDP terbuka ke internet publik serta) Tj
+T* /F1 10 Tf (akun VPN tanpa autentikasi multifaktor \(MFA\).) Tj
+T* /F1 10 Tf (- Strategi cadangan data 3-2-1-1-0 terbukti menjadi penyelamat utama pemulihan:) Tj
+T* /F1 10 Tf (minimal 3 salinan data, pada 2 media penyimpanan berbeda, 1 salinan offsite, 1) Tj
+T* /F1 10 Tf (salinan bersifat immutable/offline \(air-gapped\) yang kebal enkripsi, dan 0 galat) Tj
+T* /F1 10 Tf (pada uji pemulihan berkala.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## 3. KRONOLOGI PERKEMBANGAN TREN 2025-2026) Tj
+T* /F1 10 Tf (Perkembangan berita dan pola serangan pada domain ini mengalami evolusi signifikan) Tj
+T* /F1 10 Tf (dari kuartal ke kuartal:) Tj
+T* /F1 10 Tf (- Kuartal I 2025: Gelombang serangan RaaS menargetkan server virtualisasi ESXi dan) Tj
+T* /F1 10 Tf (perangkat penyimpanan jaringan NAS yang belum ditambal.) Tj
+T* /F1 10 Tf (- Kuartal III 2025: Peningkatan kasus eksfiltrasi data tanpa enkripsi \(extortion-) Tj
+T* /F1 10 Tf (only\) untuk mempercepat siklus pemerasan dan menghindari deteksi perilaku enkripsi) Tj
+T* /F1 10 Tf (massal.) Tj
+T* /F1 10 Tf (- Semester I 2026: Penguatan pedoman respons insiden sektor publik Indonesia yang) Tj
+T* /F1 10 Tf (mewajibkan isolasi backup offline serta pelaporan kebocoran data maksimal 3x24 jam) Tj
+T* /F1 10 Tf (\(72 jam\) sesuai UU PDP.) Tj
+T* /F1 10 Tf (- Semester II 2026: Pergeseran organisasi ke segmentasi Zero Trust dan pemantauan) Tj
+T* /F1 10 Tf (eksfiltrasi trafik keluar ke layanan cloud storage tidak resmi.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (Temuan lintas wilayah menegaskan adanya efek rambatan cepat \(spillover effect\):) Tj
+T* /F1 10 Tf (teknik eksploitasi atau skema penipuan siber yang pertama kali dilaporkan pada media) Tj
+T* /F1 10 Tf (keamanan siber global lazimnya segera diadaptasi ke konteks lokal Indonesia dalam) Tj
+T* /F1 10 Tf (hitungan hari hingga beberapa pekan. Oleh sebab itu, keterpaduan pemantauan sumber) Tj
+T* /F1 10 Tf (berita internasional dan nasional menjadi syarat mutlak kesiapsiagaan siber.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## 4. INDIKATOR DETEKSI SOC/SIEM DAN STRATEGI MITIGASI DEFENSIF) Tj
+T* /F1 10 Tf (### 4.1 Indikator Deteksi Dini \(SOC / SIEM / EDR\)) Tj
+T* /F1 10 Tf (Tim Security Operations Center \(SOC\) dan administrator sistem disarankan memantau) Tj
+T* /F1 10 Tf (indikator anomali berikut:) Tj
+T* /F1 10 Tf (- Penghapusan Volume Shadow Copies \(vssadmin delete shadows\) atau penonaktifan) Tj
+T* /F1 10 Tf (layanan backup dan antivirus endpoint secara mendadak.) Tj
+T* /F1 10 Tf (- Lonjakan trafik unggah \(outbound upload\) berukuran gigabita menuju layanan) Tj
+T* /F1 8.5 Tf (Halaman 2 dari 3) Tj
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 3251 >>
+stream
+BT
+/F1 10 Tf
+48 760 Td
+14 TL
+/F1 10 Tf (sinkronisasi cloud eksternal menggunakan alat seperti rclone di luar jam) Tj
+T* /F1 10 Tf (operasional.) Tj
+T* /F1 10 Tf (- Aktivitas pemindaian jaringan internal \(SMB/RDP lateral movement\) dari satu host) Tj
+T* /F1 10 Tf (workstation menuju domain controller dan server basis data.) Tj
+T* /F1 10 Tf (- Pembuatan akun administrator baru atau perubahan kebijakan Group Policy \(GPO\)) Tj
+T* /F1 10 Tf (secara tidak sah pada lingkungan Active Directory.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (### 4.2 Rekomendasi Mitigasi Teknis & Organisasional) Tj
+T* /F1 10 Tf (Berdasarkan evaluasi efektivitas pertahanan pada studi kasus insiden 2025-2026,) Tj
+T* /F1 10 Tf (langkah mitigasi prioritas yang direkomendasikan meliputi:) Tj
+T* /F1 10 Tf (- Terapkan strategi backup 3-2-1-1-0 dengan minimal satu salinan immutable atau air-) Tj
+T* /F1 10 Tf (gapped offline serta lakukan uji restorasi rutin setiap bulan.) Tj
+T* /F1 10 Tf (- Tutup akses langsung RDP \(port 3389\) dan manajemen server dari internet publik;) Tj
+T* /F1 10 Tf (wajibkan akses melalui VPN dengan phishing-resistant MFA \(FIDO2/WebAuthn\).) Tj
+T* /F1 10 Tf (- Terapkan segmentasi jaringan berbasis Zero Trust Architecture \(ZTA\) dan prinsip) Tj
+T* /F1 10 Tf (least privilege untuk membatasi pergerakan lateral penyerang.) Tj
+T* /F1 10 Tf (- Jangan membayar uang tebusan karena tidak menjamin pemulihan data penuh maupun) Tj
+T* /F1 10 Tf (penghapusan salinan curian; laporkan insiden segera ke BSSN/CSIRT.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## 5. KEPATUHAN REGULASI DAN KESIMPULAN) Tj
+T* /F1 10 Tf (Sesuai Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi \(UU PDP\)) Tj
+T* /F1 10 Tf (Pasal 46, pengendali data pribadi wajib menyampaikan pemberitahuan tertulis paling) Tj
+T* /F1 10 Tf (lambat 3x24 jam \(72 jam\) sejak mengetahui terjadinya kegagalan pelindungan data) Tj
+T* /F1 10 Tf (kepada subjek data dan lembaga otoritas PDP.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (Sebagai kesimpulan, penelitian pada jurnal J01 menegaskan bahwa ketahanan terhadap) Tj
+T* /F1 10 Tf (ancaman Jurnal Analisis Tren Ransomware Pemerasan Ganda dan Strategi Backup) Tj
+T* /F1 10 Tf (3-2-1-1-0 \(2025-2026\) menuntut integrasi antara pemantauan berita kerentanan secara) Tj
+T* /F1 10 Tf (real-time, penerapan arsitektur pertahanan berlapis \(defense-in-depth\), disiplin) Tj
+T* /F1 10 Tf (pembaruan keamanan berbasis risiko, pengujian pemulihan berkala, serta koordinasi) Tj
+T* /F1 10 Tf (aktif dengan ekosistem CSIRT dan otoritas keamanan siber terkait.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## DAFTAR PUSTAKA) Tj
+T* /F1 10 Tf ([1] CISA & International Cyber Advisories, 'Threat & Vulnerability Digest \(Nasional) Tj
+T* /F1 10 Tf (& Internasional\)', 2025-2026.) Tj
+T* /F1 10 Tf ([2] Badan Siber dan Sandi Negara \(BSSN\), 'Laporan Monitoring Keamanan Siber) Tj
+T* /F1 10 Tf (Indonesia & Panduan CSIRT', 2025-2026.) Tj
+T* /F1 10 Tf ([3] NIST, 'Cybersecurity Framework \(CSF\) 2.0 & Computer Security Incident Handling) Tj
+T* /F1 10 Tf (Guide \(SP 800-61\)', 2024.) Tj
+T* /F1 10 Tf ([4] Pemerintah Republik Indonesia, 'UU Nomor 27 Tahun 2022 tentang Pelindungan Data) Tj
+T* /F1 10 Tf (Pribadi \(UU PDP\)', 2022.) Tj
+T* /F1 8.5 Tf (Halaman 3 dari 3) Tj
+ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000128 00000 n 
+0000000198 00000 n 
+0000000273 00000 n 
+0000004063 00000 n 
+0000004199 00000 n 
+0000008036 00000 n 
+0000008172 00000 n 
+0000011475 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+11612
+%%EOF

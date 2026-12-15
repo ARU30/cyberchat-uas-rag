@@ -1,0 +1,14 @@
+# Dependensi lengkap untuk menjalankan aplikasi UAS CyberGuard ID (app.py, ingest.py, rag_pipeline.py, evaluate.py).
+fastapi>=0.115
+uvicorn[standard]>=0.30
+httpx>=0.27
+numpy>=1.26
+openai>=1.40
+psycopg[binary,pool]>=3.2
+pydantic-settings>=2.4
+pypdf>=4.3
+python-multipart>=0.0.9
+sentence-transformers>=3.0
+apscheduler>=3.10,<4
+sacremoses>=0.1
+sentencepiece>=0.2

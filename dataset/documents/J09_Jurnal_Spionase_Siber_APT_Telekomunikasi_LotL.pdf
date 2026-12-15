@@ -1,0 +1,190 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 3748 >>
+stream
+BT
+/F1 10 Tf
+48 760 Td
+14 TL
+/F2 10.5 Tf (BERITA INTERNASIONAL: KAMPANYE SPIONASE SIBER \(APT\) MENARGETKAN OPERATOR) Tj
+T* /F2 10.5 Tf (TELEKOMUNIKASI DAN DIPLOMASI) Tj
+T* /F1 10 Tf (------------------------------------------------------------------------------) Tj
+T* /F1 10 Tf (Journal of Network Security & Threat Hunting | Vol. 8, No. 3, Juli 2026, hlm.) Tj
+T* /F1 10 Tf (91-104 | Penulis: F. Akbar & W. Prasetyo | Cakupan: Internasional | Kode: J09) Tj
+T* /F1 10 Tf (==============================================================================) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## ABSTRAK) Tj
+T* /F1 10 Tf (Laporan perkembangan berita internasional mengenai aktivitas kelompok Advanced) Tj
+T* /F1 10 Tf (Persistent Threat \(APT\) yang menargetkan router inti operator telekomunikasi,) Tj
+T* /F1 10 Tf (penyedia layanan internet \(ISP\), dan lembaga pemerintahan menggunakan teknik living-) Tj
+T* /F1 10 Tf (off-the-land \(LotL\) guna menghindari deteksi.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (Penelitian ini mengkaji secara sistematis perkembangan berita insiden keamanan siber) Tj
+T* /F1 10 Tf (internasional sepanjang periode 2025-2026 melalui pendekatan studi dokumenter lintas) Tj
+T* /F1 10 Tf (buletin advisori internasional \(The Hacker News, BleepingComputer, SecurityWeek,) Tj
+T* /F1 10 Tf (Dark Reading, CISA KEV, SANS ISC\) dan pemantauan keamanan siber nasional Indonesia) Tj
+T* /F1 10 Tf (\(BSSN, CSIRT sektoral, CNN Indonesia Teknologi, CNBC Indonesia Tech, Antara Tekno,) Tj
+T* /F1 10 Tf (detikInet\). Hasil kajian merumuskan pemetaan taktik penyerang \(TTPs\), indikator) Tj
+T* /F1 10 Tf (kompromi dini \(IoC/IoA\) untuk tim SOC/SIEM, serta kerangka mitigasi defensif) Tj
+T* /F1 10 Tf (berbasis risiko yang dapat langsung diterapkan oleh praktisi, organisasi publik,) Tj
+T* /F1 10 Tf (maupun sektor swasta.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (Kata Kunci: Keamanan Siber, Internasional, J09, Mitigasi Defensif, Berita Insiden) Tj
+T* /F1 10 Tf (2025-2026) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## 1. PENDAHULUAN DAN LANSKAP ANCAMAN) Tj
+T* /F1 10 Tf (Transformasi digital yang semakin luas di sektor pemerintahan, keuangan, kesehatan,) Tj
+T* /F1 10 Tf (telekomunikasi, dan ekonomi digital mendorong peningkatan drastis permukaan serangan) Tj
+T* /F1 10 Tf (\(attack surface\). Berita keamanan siber aktual selama 2025 hingga 2026) Tj
+T* /F1 10 Tf (memperlihatkan percepatan siklus eksploitasi kerentanan serta profesionalisasi) Tj
+T* /F1 10 Tf (ekosistem kejahatan siber berbasis layanan \(cybercrime-as-a-service\). Organisasi) Tj
+T* /F1 10 Tf (tidak lagi cukup mengandalkan pertahanan perimeter tradisional semata, melainkan) Tj
+T* /F1 10 Tf (membutuhkan pemantauan intelijen ancaman \(threat intelligence\) berkelanjutan yang) Tj
+T* /F1 10 Tf (diterjemahkan langsung ke dalam kontrol teknis dan prosedur tanggap insiden.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (Fokus utama artikel jurnal J09 ini adalah membedah dinamika insiden pada topik) Tj
+T* /F1 10 Tf (Berita Internasional: Kampanye Spionase Siber \(APT\) Menargetkan Operator) Tj
+T* /F1 10 Tf (Telekomunikasi dan Diplomasi, mengevaluasi akar penyebab kegagalan pertahanan yang) Tj
+T* /F1 10 Tf (berulang pada kasus nyata, serta menyusun panduan mitigasi terukur yang selaras) Tj
+T* /F1 10 Tf (dengan standar internasional dan regulasi keamanan siber di Indonesia.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## 2. METODOLOGI KAJIAN DAN TEMUAN INSIDEN UTAMA) Tj
+T* /F1 10 Tf (Analisis dilakukan dengan menghimpun laporan insiden terverifikasi, catatan) Tj
+T* /F1 10 Tf (kerentanan \(CVE\), serta pedoman operasional tanggap insiden sepanjang 2025-2026.) Tj
+T* /F1 10 Tf (Temuan empiris utama yang teridentifikasi adalah sebagai berikut:) Tj
+T* /F1 8.5 Tf (Halaman 1 dari 3) Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 3709 >>
+stream
+BT
+/F1 10 Tf
+48 760 Td
+14 TL
+/F1 10 Tf (- Investigasi keamanan siber internasional mengungkapkan kampanye spionase jangka) Tj
+T* /F1 10 Tf (panjang yang menyusupi infrastruktur telekomunikasi dan ISP untuk memantau metadata) Tj
+T* /F1 10 Tf (komunikasi serta lalu lintas jaringan.) Tj
+T* /F1 10 Tf (- Kelompok APT modern semakin mengurangi penggunaan malware kustom yang mudah) Tj
+T* /F1 10 Tf (dikenali antivirus dan beralih ke teknik Living-off-the-Land \(LotL\) dengan) Tj
+T* /F1 10 Tf (memanfaatkan utilitas bawaan sistem operasi dan router.) Tj
+T* /F1 10 Tf (- Penyusupan sering memanfaatkan perangkat jaringan berumur tua, kredensial) Tj
+T* /F1 10 Tf (administrator tanpa rotasi, serta kelemahan konfigurasi protokol routing dan) Tj
+T* /F1 10 Tf (antarmuka manajemen.) Tj
+T* /F1 10 Tf (- BSSN bersama mitra internasional menganjurkan penggunaan enkripsi end-to-end) Tj
+T* /F1 10 Tf (\(E2EE\) pada komunikasi sensitif untuk memitigasi risiko penyadapan di tingkat) Tj
+T* /F1 10 Tf (jaringan transit.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## 3. KRONOLOGI PERKEMBANGAN TREN 2025-2026) Tj
+T* /F1 10 Tf (Perkembangan berita dan pola serangan pada domain ini mengalami evolusi signifikan) Tj
+T* /F1 10 Tf (dari kuartal ke kuartal:) Tj
+T* /F1 10 Tf (- Akhir 2025: Pengungkapan kampanye intrusi operator telekomunikasi global memicu) Tj
+T* /F1 10 Tf (panduan penguatan keamanan router inti dan penonaktifan layanan manajemen lawas.) Tj
+T* /F1 10 Tf (- 2026: Peningkatan adopsi threat hunting proaktif berbasis perilaku LotL dan) Tj
+T* /F1 10 Tf (enkripsi komunikasi terverifikasi di lingkungan pemerintahan serta perusahaan) Tj
+T* /F1 10 Tf (strategis.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (Temuan lintas wilayah menegaskan adanya efek rambatan cepat \(spillover effect\):) Tj
+T* /F1 10 Tf (teknik eksploitasi atau skema penipuan siber yang pertama kali dilaporkan pada media) Tj
+T* /F1 10 Tf (keamanan siber global lazimnya segera diadaptasi ke konteks lokal Indonesia dalam) Tj
+T* /F1 10 Tf (hitungan hari hingga beberapa pekan. Oleh sebab itu, keterpaduan pemantauan sumber) Tj
+T* /F1 10 Tf (berita internasional dan nasional menjadi syarat mutlak kesiapsiagaan siber.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## 4. INDIKATOR DETEKSI SOC/SIEM DAN STRATEGI MITIGASI DEFENSIF) Tj
+T* /F1 10 Tf (### 4.1 Indikator Deteksi Dini \(SOC / SIEM / EDR\)) Tj
+T* /F1 10 Tf (Tim Security Operations Center \(SOC\) dan administrator sistem disarankan memantau) Tj
+T* /F1 10 Tf (indikator anomali berikut:) Tj
+T* /F1 10 Tf (- Penggunaan alat administratif sah \(PowerShell, WMI, SSH tunneling, netsh\) pada jam) Tj
+T* /F1 10 Tf (tidak wajar atau dari akun layanan yang tidak semestinya.) Tj
+T* /F1 10 Tf (- Penerusan paket \(port forwarding\) atau konfigurasi terowongan \(tunnel\) baru pada) Tj
+T* /F1 10 Tf (perangkat router tanpa tiket perubahan resmi.) Tj
+T* /F1 10 Tf (- Akses berulang ke sistem direktori identitas \(Active Directory / LDAP\) untuk) Tj
+T* /F1 10 Tf (memetakan struktur akun pejabat atau administrator jaringan.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (### 4.2 Rekomendasi Mitigasi Teknis & Organisasional) Tj
+T* /F1 10 Tf (Berdasarkan evaluasi efektivitas pertahanan pada studi kasus insiden 2025-2026,) Tj
+T* /F1 10 Tf (langkah mitigasi prioritas yang direkomendasikan meliputi:) Tj
+T* /F1 10 Tf (- Lakukan threat hunting berkala terhadap aktivitas Living-off-the-Land \(LotL\) serta) Tj
+T* /F1 10 Tf (audit konfigurasi router/switch inti terhadap baseline keamanan.) Tj
+T* /F1 10 Tf (- Gunakan aplikasi komunikasi berenkripsi end-to-end \(E2EE\) terverifikasi untuk) Tj
+T* /F1 10 Tf (koordinasi sensitif dan wajibkan hardware-backed MFA \(FIDO2\) bagi administrator) Tj
+T* /F1 8.5 Tf (Halaman 2 dari 3) Tj
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 1831 >>
+stream
+BT
+/F1 10 Tf
+48 760 Td
+14 TL
+/F1 10 Tf (jaringan.) Tj
+T* /F1 10 Tf (- Terapkan pemantauan integritas konfigurasi jaringan otomatis dan pencatatan syslog) Tj
+T* /F1 10 Tf (terpusat ke server SIEM eksternal.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## 5. KEPATUHAN REGULASI DAN KESIMPULAN) Tj
+T* /F1 10 Tf (Operator telekomunikasi termasuk kategori Infrastruktur Informasi Vital yang) Tj
+T* /F1 10 Tf (diwajibkan menerapkan standar pengamanan jaringan tinggi serta pelaporan insiden) Tj
+T* /F1 10 Tf (cepat ke otoritas keamanan siber.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (Sebagai kesimpulan, penelitian pada jurnal J09 menegaskan bahwa ketahanan terhadap) Tj
+T* /F1 10 Tf (ancaman Berita Internasional: Kampanye Spionase Siber \(APT\) Menargetkan Operator) Tj
+T* /F1 10 Tf (Telekomunikasi dan Diplomasi menuntut integrasi antara pemantauan berita kerentanan) Tj
+T* /F1 10 Tf (secara real-time, penerapan arsitektur pertahanan berlapis \(defense-in-depth\),) Tj
+T* /F1 10 Tf (disiplin pembaruan keamanan berbasis risiko, pengujian pemulihan berkala, serta) Tj
+T* /F1 10 Tf (koordinasi aktif dengan ekosistem CSIRT dan otoritas keamanan siber terkait.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## DAFTAR PUSTAKA) Tj
+T* /F1 10 Tf ([1] CISA & International Cyber Advisories, 'Threat & Vulnerability Digest) Tj
+T* /F1 10 Tf (\(Internasional\)', 2025-2026.) Tj
+T* /F1 10 Tf ([2] Badan Siber dan Sandi Negara \(BSSN\), 'Laporan Monitoring Keamanan Siber) Tj
+T* /F1 10 Tf (Indonesia & Panduan CSIRT', 2025-2026.) Tj
+T* /F1 10 Tf ([3] NIST, 'Cybersecurity Framework \(CSF\) 2.0 & Computer Security Incident Handling) Tj
+T* /F1 10 Tf (Guide \(SP 800-61\)', 2024.) Tj
+T* /F1 10 Tf ([4] Pemerintah Republik Indonesia, 'UU Nomor 27 Tahun 2022 tentang Pelindungan Data) Tj
+T* /F1 10 Tf (Pribadi \(UU PDP\)', 2022.) Tj
+T* /F1 8.5 Tf (Halaman 3 dari 3) Tj
+ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000128 00000 n 
+0000000198 00000 n 
+0000000273 00000 n 
+0000004073 00000 n 
+0000004209 00000 n 
+0000007970 00000 n 
+0000008106 00000 n 
+0000009989 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+10126
+%%EOF

@@ -1,0 +1,9 @@
+config,chunk_strategy,recall_at_k,single_hop_recall,multi_hop_recall,context_precision,mrr,faithfulness,answer_relevance,ood_rejection_accuracy,avg_latency_ms
+Fixed-Size Chunking + Hybrid Rerank,fixed,1.0,1.0,1.0,1.0,1.0,0.9988,0.8665,1.0,27.2
+Recursive Chunking + Hybrid Rerank,recursive,1.0,1.0,1.0,0.984,1.0,0.9988,0.8727,1.0,24.5
+Baseline (Tanpa RAG),none,0.0,0.0,0.0,0.0,0.0,0.0,0.2521,0.0,0.0
+BM25 Only (Lexical),recursive,1.0,1.0,1.0,0.962,1.0,0.9985,0.8494,1.0,1.2
+Dense Vector Only (e5-small),recursive,0.9667,1.0,0.9,0.9951,1.0,0.9989,0.8884,1.0,22.6
+Hybrid Search (BM25 + Vector RRF),recursive,1.0,1.0,1.0,0.9896,1.0,0.9986,0.8635,1.0,21.9
+Hybrid + Multi-Signal Re-ranking,recursive,1.0,1.0,1.0,0.984,1.0,0.9988,0.8727,1.0,26.8
+Hybrid + RL-Weighted Re-ranking (REINFORCE),recursive,1.0,1.0,1.0,0.9751,1.0,0.9989,0.878,1.0,25.1

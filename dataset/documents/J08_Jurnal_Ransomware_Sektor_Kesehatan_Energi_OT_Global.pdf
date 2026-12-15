@@ -1,0 +1,189 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 3675 >>
+stream
+BT
+/F1 10 Tf
+48 760 Td
+14 TL
+/F2 10.5 Tf (BERITA INTERNASIONAL: DAMPAK RANSOMWARE PADA SEKTOR KESEHATAN, ENERGI, DAN) Tj
+T* /F2 10.5 Tf (INFRASTRUKTUR KRITIS GLOBAL) Tj
+T* /F1 10 Tf (------------------------------------------------------------------------------) Tj
+T* /F1 10 Tf (International Review of Critical Infrastructure Protection | Vol. 12, No. 1, Juni) Tj
+T* /F1 10 Tf (2026, hlm. 33-47 | Penulis: Y. Kurniawan & L. Dewi | Cakupan: Internasional |) Tj
+T* /F1 10 Tf (Kode: J08) Tj
+T* /F1 10 Tf (==============================================================================) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## ABSTRAK) Tj
+T* /F1 10 Tf (Ringkasan perkembangan berita internasional tentang serangan ransomware yang) Tj
+T* /F1 10 Tf (mengganggu layanan rumah sakit, jaringan distribusi energi, pelabuhan, dan sistem) Tj
+T* /F1 10 Tf (manufaktur \(OT/ICS\) sepanjang 2025-2026 beserta strategi pemisahan jaringan IT dan) Tj
+T* /F1 10 Tf (Operational Technology \(OT\).) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (Penelitian ini mengkaji secara sistematis perkembangan berita insiden keamanan siber) Tj
+T* /F1 10 Tf (internasional sepanjang periode 2025-2026 melalui pendekatan studi dokumenter lintas) Tj
+T* /F1 10 Tf (buletin advisori internasional \(The Hacker News, BleepingComputer, SecurityWeek,) Tj
+T* /F1 10 Tf (Dark Reading, CISA KEV, SANS ISC\) dan pemantauan keamanan siber nasional Indonesia) Tj
+T* /F1 10 Tf (\(BSSN, CSIRT sektoral, CNN Indonesia Teknologi, CNBC Indonesia Tech, Antara Tekno,) Tj
+T* /F1 10 Tf (detikInet\). Hasil kajian merumuskan pemetaan taktik penyerang \(TTPs\), indikator) Tj
+T* /F1 10 Tf (kompromi dini \(IoC/IoA\) untuk tim SOC/SIEM, serta kerangka mitigasi defensif) Tj
+T* /F1 10 Tf (berbasis risiko yang dapat langsung diterapkan oleh praktisi, organisasi publik,) Tj
+T* /F1 10 Tf (maupun sektor swasta.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (Kata Kunci: Keamanan Siber, Internasional, J08, Mitigasi Defensif, Berita Insiden) Tj
+T* /F1 10 Tf (2025-2026) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## 1. PENDAHULUAN DAN LANSKAP ANCAMAN) Tj
+T* /F1 10 Tf (Transformasi digital yang semakin luas di sektor pemerintahan, keuangan, kesehatan,) Tj
+T* /F1 10 Tf (telekomunikasi, dan ekonomi digital mendorong peningkatan drastis permukaan serangan) Tj
+T* /F1 10 Tf (\(attack surface\). Berita keamanan siber aktual selama 2025 hingga 2026) Tj
+T* /F1 10 Tf (memperlihatkan percepatan siklus eksploitasi kerentanan serta profesionalisasi) Tj
+T* /F1 10 Tf (ekosistem kejahatan siber berbasis layanan \(cybercrime-as-a-service\). Organisasi) Tj
+T* /F1 10 Tf (tidak lagi cukup mengandalkan pertahanan perimeter tradisional semata, melainkan) Tj
+T* /F1 10 Tf (membutuhkan pemantauan intelijen ancaman \(threat intelligence\) berkelanjutan yang) Tj
+T* /F1 10 Tf (diterjemahkan langsung ke dalam kontrol teknis dan prosedur tanggap insiden.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (Fokus utama artikel jurnal J08 ini adalah membedah dinamika insiden pada topik) Tj
+T* /F1 10 Tf (Berita Internasional: Dampak Ransomware pada Sektor Kesehatan, Energi, dan) Tj
+T* /F1 10 Tf (Infrastruktur Kritis Global, mengevaluasi akar penyebab kegagalan pertahanan yang) Tj
+T* /F1 10 Tf (berulang pada kasus nyata, serta menyusun panduan mitigasi terukur yang selaras) Tj
+T* /F1 10 Tf (dengan standar internasional dan regulasi keamanan siber di Indonesia.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## 2. METODOLOGI KAJIAN DAN TEMUAN INSIDEN UTAMA) Tj
+T* /F1 10 Tf (Analisis dilakukan dengan menghimpun laporan insiden terverifikasi, catatan) Tj
+T* /F1 10 Tf (kerentanan \(CVE\), serta pedoman operasional tanggap insiden sepanjang 2025-2026.) Tj
+T* /F1 8.5 Tf (Halaman 1 dari 3) Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 3689 >>
+stream
+BT
+/F1 10 Tf
+48 760 Td
+14 TL
+/F1 10 Tf (Temuan empiris utama yang teridentifikasi adalah sebagai berikut:) Tj
+T* /F1 10 Tf (- Sektor kesehatan \(rumah sakit dan jaringan laboratorium\) terus menjadi sasaran) Tj
+T* /F1 10 Tf (paling rentan karena tuntutan ketersediaan sistem rekam medis 24 jam membuat tekanan) Tj
+T* /F1 10 Tf (pemulihan sangat tinggi.) Tj
+T* /F1 10 Tf (- Serangan terhadap perusahaan manufaktur dan energi memperlihatkan risiko) Tj
+T* /F1 10 Tf (perambatan insiden dari jaringan perkantoran \(IT\) menuju sistem kendali industri) Tj
+T* /F1 10 Tf (\(OT/SCADA\) bila tidak terdapat zona demiliterisasi \(IDMZ\).) Tj
+T* /F1 10 Tf (- Operasi penegakan hukum internasional \(seperti aksi gabungan Europol, FBI, dan) Tj
+T* /F1 10 Tf (NCA\) berhasil menyita infrastruktur server beberapa kelompok RaaS dan merilis kunci) Tj
+T* /F1 10 Tf (dekripsi gratis melalui proyek No More Ransom.) Tj
+T* /F1 10 Tf (- Meskipun terjadi pembubaran beberapa geng ransomware besar, afiliasi penyerang) Tj
+T* /F1 10 Tf (cepat melakukan rebranding ke nama kelompok baru dengan taktik serupa.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## 3. KRONOLOGI PERKEMBANGAN TREN 2025-2026) Tj
+T* /F1 10 Tf (Perkembangan berita dan pola serangan pada domain ini mengalami evolusi signifikan) Tj
+T* /F1 10 Tf (dari kuartal ke kuartal:) Tj
+T* /F1 10 Tf (- 2025: Gangguan layanan pemrosesan klaim kesehatan dan rantai pasok logistik global) Tj
+T* /F1 10 Tf (memicu kebijakan ketahanan siber sektor kritis yang lebih ketat.) Tj
+T* /F1 10 Tf (- 2026: Peningkatan investasi pemisahan jaringan IT/OT, pemantauan trafik protokol) Tj
+T* /F1 10 Tf (industri pasif, serta latihan pemulihan operasional manual \(downtime procedure\) di) Tj
+T* /F1 10 Tf (rumah sakit.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (Temuan lintas wilayah menegaskan adanya efek rambatan cepat \(spillover effect\):) Tj
+T* /F1 10 Tf (teknik eksploitasi atau skema penipuan siber yang pertama kali dilaporkan pada media) Tj
+T* /F1 10 Tf (keamanan siber global lazimnya segera diadaptasi ke konteks lokal Indonesia dalam) Tj
+T* /F1 10 Tf (hitungan hari hingga beberapa pekan. Oleh sebab itu, keterpaduan pemantauan sumber) Tj
+T* /F1 10 Tf (berita internasional dan nasional menjadi syarat mutlak kesiapsiagaan siber.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## 4. INDIKATOR DETEKSI SOC/SIEM DAN STRATEGI MITIGASI DEFENSIF) Tj
+T* /F1 10 Tf (### 4.1 Indikator Deteksi Dini \(SOC / SIEM / EDR\)) Tj
+T* /F1 10 Tf (Tim Security Operations Center \(SOC\) dan administrator sistem disarankan memantau) Tj
+T* /F1 10 Tf (indikator anomali berikut:) Tj
+T* /F1 10 Tf (- Komunikasi lintas segmen yang tidak semestinya antara workstation perkantoran IT) Tj
+T* /F1 10 Tf (dan jaringan kendali OT/SCADA.) Tj
+T* /F1 10 Tf (- Pencarian otomatis berkas rekam medis, dokumen keuangan, atau gambar teknik CAD) Tj
+T* /F1 10 Tf (oleh akun layanan.) Tj
+T* /F1 10 Tf (- Peningkatan aktivitas enkripsi berkas pada server file bersama \(NAS/file server\)) Tj
+T* /F1 10 Tf (di akhir pekan atau hari libur.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (### 4.2 Rekomendasi Mitigasi Teknis & Organisasional) Tj
+T* /F1 10 Tf (Berdasarkan evaluasi efektivitas pertahanan pada studi kasus insiden 2025-2026,) Tj
+T* /F1 10 Tf (langkah mitigasi prioritas yang direkomendasikan meliputi:) Tj
+T* /F1 10 Tf (- Pisahkan jaringan IT dan OT secara ketat menggunakan Industrial DMZ \(IDMZ\),) Tj
+T* /F1 10 Tf (firewall stateful, serta tanpa akses langsung internet ke perangkat OT.) Tj
+T* /F1 10 Tf (- Siapkan prosedur operasional darurat manual dan simpan cadangan immutable) Tj
+T* /F1 10 Tf (3-2-1-1-0 yang teruji untuk sistem rekam medis serta kendali layanan vital.) Tj
+T* /F1 8.5 Tf (Halaman 2 dari 3) Tj
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 1810 >>
+stream
+BT
+/F1 10 Tf
+48 760 Td
+14 TL
+/F1 10 Tf (- Periksa ketersediaan dekriptor gratis di inisiatif No More Ransom serta) Tj
+T* /F1 10 Tf (koordinasikan insiden dengan otoritas CSIRT dan penegak hukum.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## 5. KEPATUHAN REGULASI DAN KESIMPULAN) Tj
+T* /F1 10 Tf (Ketahanan siber sektor kesehatan dan energi diatur ketat dalam EU NIS2 Directive di) Tj
+T* /F1 10 Tf (Eropa, panduan CISA sektor infrastruktur kritis di AS, serta Perpres Pelindungan IIV) Tj
+T* /F1 10 Tf (di Indonesia.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (Sebagai kesimpulan, penelitian pada jurnal J08 menegaskan bahwa ketahanan terhadap) Tj
+T* /F1 10 Tf (ancaman Berita Internasional: Dampak Ransomware pada Sektor Kesehatan, Energi, dan) Tj
+T* /F1 10 Tf (Infrastruktur Kritis Global menuntut integrasi antara pemantauan berita kerentanan) Tj
+T* /F1 10 Tf (secara real-time, penerapan arsitektur pertahanan berlapis \(defense-in-depth\),) Tj
+T* /F1 10 Tf (disiplin pembaruan keamanan berbasis risiko, pengujian pemulihan berkala, serta) Tj
+T* /F1 10 Tf (koordinasi aktif dengan ekosistem CSIRT dan otoritas keamanan siber terkait.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## DAFTAR PUSTAKA) Tj
+T* /F1 10 Tf ([1] CISA & International Cyber Advisories, 'Threat & Vulnerability Digest) Tj
+T* /F1 10 Tf (\(Internasional\)', 2025-2026.) Tj
+T* /F1 10 Tf ([2] Badan Siber dan Sandi Negara \(BSSN\), 'Laporan Monitoring Keamanan Siber) Tj
+T* /F1 10 Tf (Indonesia & Panduan CSIRT', 2025-2026.) Tj
+T* /F1 10 Tf ([3] NIST, 'Cybersecurity Framework \(CSF\) 2.0 & Computer Security Incident Handling) Tj
+T* /F1 10 Tf (Guide \(SP 800-61\)', 2024.) Tj
+T* /F1 10 Tf ([4] Pemerintah Republik Indonesia, 'UU Nomor 27 Tahun 2022 tentang Pelindungan Data) Tj
+T* /F1 10 Tf (Pribadi \(UU PDP\)', 2022.) Tj
+T* /F1 8.5 Tf (Halaman 3 dari 3) Tj
+ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000128 00000 n 
+0000000198 00000 n 
+0000000273 00000 n 
+0000004000 00000 n 
+0000004136 00000 n 
+0000007877 00000 n 
+0000008013 00000 n 
+0000009875 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+10012
+%%EOF

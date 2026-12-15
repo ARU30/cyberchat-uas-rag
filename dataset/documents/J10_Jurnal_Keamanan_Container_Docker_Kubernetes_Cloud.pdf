@@ -1,0 +1,189 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 3775 >>
+stream
+BT
+/F1 10 Tf
+48 760 Td
+14 TL
+/F2 10.5 Tf (BERITA INTERNASIONAL: ANCAMAN KEAMANAN CONTAINER DOCKER, KUBERNETES, DAN) Tj
+T* /F2 10.5 Tf (PENGERASAN CLOUD-NATIVE) Tj
+T* /F1 10 Tf (------------------------------------------------------------------------------) Tj
+T* /F1 10 Tf (Journal of Cloud-Native Security & Orchestration | Vol. 6, No. 3, Juli 2026, hlm.) Tj
+T* /F1 10 Tf (112-125 | Penulis: M. Rizky & S. Anggraini | Cakupan: Internasional | Kode: J10) Tj
+T* /F1 10 Tf (==============================================================================) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## ABSTRAK) Tj
+T* /F1 10 Tf (Ringkasan berita teknologi dan keamanan siber global terkait insiden eskalasi hak) Tj
+T* /F1 10 Tf (istimewa pada cluster Kubernetes, image Docker berbahaya di registry publik, serta) Tj
+T* /F1 10 Tf (praktik pengerasan Pod Security Standards, non-root container, dan NetworkPolicy.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (Penelitian ini mengkaji secara sistematis perkembangan berita insiden keamanan siber) Tj
+T* /F1 10 Tf (internasional sepanjang periode 2025-2026 melalui pendekatan studi dokumenter lintas) Tj
+T* /F1 10 Tf (buletin advisori internasional \(The Hacker News, BleepingComputer, SecurityWeek,) Tj
+T* /F1 10 Tf (Dark Reading, CISA KEV, SANS ISC\) dan pemantauan keamanan siber nasional Indonesia) Tj
+T* /F1 10 Tf (\(BSSN, CSIRT sektoral, CNN Indonesia Teknologi, CNBC Indonesia Tech, Antara Tekno,) Tj
+T* /F1 10 Tf (detikInet\). Hasil kajian merumuskan pemetaan taktik penyerang \(TTPs\), indikator) Tj
+T* /F1 10 Tf (kompromi dini \(IoC/IoA\) untuk tim SOC/SIEM, serta kerangka mitigasi defensif) Tj
+T* /F1 10 Tf (berbasis risiko yang dapat langsung diterapkan oleh praktisi, organisasi publik,) Tj
+T* /F1 10 Tf (maupun sektor swasta.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (Kata Kunci: Keamanan Siber, Internasional, J10, Mitigasi Defensif, Berita Insiden) Tj
+T* /F1 10 Tf (2025-2026) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## 1. PENDAHULUAN DAN LANSKAP ANCAMAN) Tj
+T* /F1 10 Tf (Transformasi digital yang semakin luas di sektor pemerintahan, keuangan, kesehatan,) Tj
+T* /F1 10 Tf (telekomunikasi, dan ekonomi digital mendorong peningkatan drastis permukaan serangan) Tj
+T* /F1 10 Tf (\(attack surface\). Berita keamanan siber aktual selama 2025 hingga 2026) Tj
+T* /F1 10 Tf (memperlihatkan percepatan siklus eksploitasi kerentanan serta profesionalisasi) Tj
+T* /F1 10 Tf (ekosistem kejahatan siber berbasis layanan \(cybercrime-as-a-service\). Organisasi) Tj
+T* /F1 10 Tf (tidak lagi cukup mengandalkan pertahanan perimeter tradisional semata, melainkan) Tj
+T* /F1 10 Tf (membutuhkan pemantauan intelijen ancaman \(threat intelligence\) berkelanjutan yang) Tj
+T* /F1 10 Tf (diterjemahkan langsung ke dalam kontrol teknis dan prosedur tanggap insiden.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (Fokus utama artikel jurnal J10 ini adalah membedah dinamika insiden pada topik) Tj
+T* /F1 10 Tf (Berita Internasional: Ancaman Keamanan Container Docker, Kubernetes, dan Pengerasan) Tj
+T* /F1 10 Tf (Cloud-Native, mengevaluasi akar penyebab kegagalan pertahanan yang berulang pada) Tj
+T* /F1 10 Tf (kasus nyata, serta menyusun panduan mitigasi terukur yang selaras dengan standar) Tj
+T* /F1 10 Tf (internasional dan regulasi keamanan siber di Indonesia.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## 2. METODOLOGI KAJIAN DAN TEMUAN INSIDEN UTAMA) Tj
+T* /F1 10 Tf (Analisis dilakukan dengan menghimpun laporan insiden terverifikasi, catatan) Tj
+T* /F1 10 Tf (kerentanan \(CVE\), serta pedoman operasional tanggap insiden sepanjang 2025-2026.) Tj
+T* /F1 10 Tf (Temuan empiris utama yang teridentifikasi adalah sebagai berikut:) Tj
+T* /F1 10 Tf (- Seiring adopsi arsitektur cloud-native, berita insiden keamanan global mencatat) Tj
+T* /F1 8.5 Tf (Halaman 1 dari 3) Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 3644 >>
+stream
+BT
+/F1 10 Tf
+48 760 Td
+14 TL
+/F1 10 Tf (peningkatan serangan terhadap API server Kubernetes yang terekspos publik tanpa) Tj
+T* /F1 10 Tf (autentikasi ketat serta pod yang berjalan dengan mode privileged.) Tj
+T* /F1 10 Tf (- Image container publik yang disusupi penambang kripto \(cryptojacking\) maupun) Tj
+T* /F1 10 Tf (backdoor sering terunduh tanpa sengaja ketika tim tidak memverifikasi tanda tangan) Tj
+T* /F1 10 Tf (image atau tidak memindai kerentanan image sebelum deploy.) Tj
+T* /F1 10 Tf (- Konfigurasi pod yang berjalan sebagai user root disertai mount `hostPath`) Tj
+T* /F1 10 Tf (memungkinkan penyerang melakukan container escape dan mengambil alih seluruh node) Tj
+T* /F1 10 Tf (server cluster.) Tj
+T* /F1 10 Tf (- Penerapan Pod Security Standards \(profil Restricted\), read-only root filesystem,) Tj
+T* /F1 10 Tf (RBAC minimal, dan pemindaian image otomatis di pipeline CI/CD merupakan kunci utama) Tj
+T* /F1 10 Tf (mitigasi.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## 3. KRONOLOGI PERKEMBANGAN TREN 2025-2026) Tj
+T* /F1 10 Tf (Perkembangan berita dan pola serangan pada domain ini mengalami evolusi signifikan) Tj
+T* /F1 10 Tf (dari kuartal ke kuartal:) Tj
+T* /F1 10 Tf (- 2025: Kampanye pemindaian otomatis terhadap port Kubernetes API \(6443\) dan Kubelet) Tj
+T* /F1 10 Tf (\(10250\) yang salah konfigurasi di lingkungan cloud publik.) Tj
+T* /F1 10 Tf (- 2026: Adopsi luas image distroless/minimal, penandatanganan image container) Tj
+T* /F1 10 Tf (\(Cosign\), serta pemantauan perilaku runtime berbasis eBPF \(seperti Falco/Cilium) Tj
+T* /F1 10 Tf (Tetragon\).) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (Temuan lintas wilayah menegaskan adanya efek rambatan cepat \(spillover effect\):) Tj
+T* /F1 10 Tf (teknik eksploitasi atau skema penipuan siber yang pertama kali dilaporkan pada media) Tj
+T* /F1 10 Tf (keamanan siber global lazimnya segera diadaptasi ke konteks lokal Indonesia dalam) Tj
+T* /F1 10 Tf (hitungan hari hingga beberapa pekan. Oleh sebab itu, keterpaduan pemantauan sumber) Tj
+T* /F1 10 Tf (berita internasional dan nasional menjadi syarat mutlak kesiapsiagaan siber.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## 4. INDIKATOR DETEKSI SOC/SIEM DAN STRATEGI MITIGASI DEFENSIF) Tj
+T* /F1 10 Tf (### 4.1 Indikator Deteksi Dini \(SOC / SIEM / EDR\)) Tj
+T* /F1 10 Tf (Tim Security Operations Center \(SOC\) dan administrator sistem disarankan memantau) Tj
+T* /F1 10 Tf (indikator anomali berikut:) Tj
+T* /F1 10 Tf (- Pembuatan pod baru dengan spesifikasi `privileged: true`, `hostNetwork: true`,) Tj
+T* /F1 10 Tf (atau mount direktori sensitif host \(`/etc`, `/var/run/docker.sock`\).) Tj
+T* /F1 10 Tf (- Eksekusi shell interaktif \(`kubectl exec`\) atau unduhan binary eksternal di dalam) Tj
+T* /F1 10 Tf (container produksi yang seharusnya bersifat immutable.) Tj
+T* /F1 10 Tf (- Konsumsi CPU tinggi berkepanjangan pada node cluster yang tidak berkorelasi dengan) Tj
+T* /F1 10 Tf (lonjakan trafik pengguna.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (### 4.2 Rekomendasi Mitigasi Teknis & Organisasional) Tj
+T* /F1 10 Tf (Berdasarkan evaluasi efektivitas pertahanan pada studi kasus insiden 2025-2026,) Tj
+T* /F1 10 Tf (langkah mitigasi prioritas yang direkomendasikan meliputi:) Tj
+T* /F1 10 Tf (- Jalankan seluruh container sebagai non-root user, aktifkan) Tj
+T* /F1 10 Tf (`readOnlyRootFilesystem: true`, dan buang seluruh Linux capabilities yang tidak) Tj
+T* /F1 10 Tf (diperlukan.) Tj
+T* /F1 10 Tf (- Terapkan Kubernetes Pod Security Standards \(Restricted\), isolasi trafik antar-pod) Tj
+T* /F1 10 Tf (dengan NetworkPolicy, serta batasi hak akses RBAC sesuai prinsip least privilege.) Tj
+T* /F1 8.5 Tf (Halaman 2 dari 3) Tj
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 1801 >>
+stream
+BT
+/F1 10 Tf
+48 760 Td
+14 TL
+/F1 10 Tf (- Gunakan private container registry terpercaya, pindai CVE pada image sebelum) Tj
+T* /F1 10 Tf (produksi, dan verifikasi tanda tangan digital image sebelum dijalankan.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## 5. KEPATUHAN REGULASI DAN KESIMPULAN) Tj
+T* /F1 10 Tf (Pengerasan lingkungan container dan orkestrasi cloud-native mengacu pada CIS) Tj
+T* /F1 10 Tf (Benchmarks untuk Docker dan Kubernetes serta panduan Kubernetes Hardening dari) Tj
+T* /F1 10 Tf (NSA/CISA.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (Sebagai kesimpulan, penelitian pada jurnal J10 menegaskan bahwa ketahanan terhadap) Tj
+T* /F1 10 Tf (ancaman Berita Internasional: Ancaman Keamanan Container Docker, Kubernetes, dan) Tj
+T* /F1 10 Tf (Pengerasan Cloud-Native menuntut integrasi antara pemantauan berita kerentanan) Tj
+T* /F1 10 Tf (secara real-time, penerapan arsitektur pertahanan berlapis \(defense-in-depth\),) Tj
+T* /F1 10 Tf (disiplin pembaruan keamanan berbasis risiko, pengujian pemulihan berkala, serta) Tj
+T* /F1 10 Tf (koordinasi aktif dengan ekosistem CSIRT dan otoritas keamanan siber terkait.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## DAFTAR PUSTAKA) Tj
+T* /F1 10 Tf ([1] CISA & International Cyber Advisories, 'Threat & Vulnerability Digest) Tj
+T* /F1 10 Tf (\(Internasional\)', 2025-2026.) Tj
+T* /F1 10 Tf ([2] Badan Siber dan Sandi Negara \(BSSN\), 'Laporan Monitoring Keamanan Siber) Tj
+T* /F1 10 Tf (Indonesia & Panduan CSIRT', 2025-2026.) Tj
+T* /F1 10 Tf ([3] NIST, 'Cybersecurity Framework \(CSF\) 2.0 & Computer Security Incident Handling) Tj
+T* /F1 10 Tf (Guide \(SP 800-61\)', 2024.) Tj
+T* /F1 10 Tf ([4] Pemerintah Republik Indonesia, 'UU Nomor 27 Tahun 2022 tentang Pelindungan Data) Tj
+T* /F1 10 Tf (Pribadi \(UU PDP\)', 2022.) Tj
+T* /F1 8.5 Tf (Halaman 3 dari 3) Tj
+ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000128 00000 n 
+0000000198 00000 n 
+0000000273 00000 n 
+0000004100 00000 n 
+0000004236 00000 n 
+0000007932 00000 n 
+0000008068 00000 n 
+0000009921 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+10058
+%%EOF

@@ -1,0 +1,192 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 3661 >>
+stream
+BT
+/F1 10 Tf
+48 760 Td
+14 TL
+/F2 10.5 Tf (BERITA NASIONAL: PEMANTAUAN ANOMALI TRAFIK SIBER INDONESIA DAN PERINGATAN DINI) Tj
+T* /F2 10.5 Tf (BSSN) Tj
+T* /F1 10 Tf (------------------------------------------------------------------------------) Tj
+T* /F1 10 Tf (Jurnal Sistem Informasi & Keamanan Jaringan \(JSIKJ\) | Vol. 9, No. 2, Agustus 2026,) Tj
+T* /F1 10 Tf (hlm. 60-73 | Penulis: T. Hidayatullah & R. Amalia | Cakupan: Nasional \(Indonesia\)) Tj
+T* /F1 10 Tf (| Kode: J11) Tj
+T* /F1 10 Tf (==============================================================================) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## ABSTRAK) Tj
+T* /F1 10 Tf (Rangkuman berita keamanan siber nasional mengenai laporan pemantauan anomali trafik) Tj
+T* /F1 10 Tf (siber Indonesia oleh BSSN \(honeynet dan NCSOC\), dominasi aktivitas malware, trojan,) Tj
+T* /F1 10 Tf (eksploitasi aplikasi web, serta langkah koordinasi respons cepat bersama CSIRT) Tj
+T* /F1 10 Tf (daerah dan sektoral.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (Penelitian ini mengkaji secara sistematis perkembangan berita insiden keamanan siber) Tj
+T* /F1 10 Tf (nasional \(indonesia\) sepanjang periode 2025-2026 melalui pendekatan studi dokumenter) Tj
+T* /F1 10 Tf (lintas buletin advisori internasional \(The Hacker News, BleepingComputer,) Tj
+T* /F1 10 Tf (SecurityWeek, Dark Reading, CISA KEV, SANS ISC\) dan pemantauan keamanan siber) Tj
+T* /F1 10 Tf (nasional Indonesia \(BSSN, CSIRT sektoral, CNN Indonesia Teknologi, CNBC Indonesia) Tj
+T* /F1 10 Tf (Tech, Antara Tekno, detikInet\). Hasil kajian merumuskan pemetaan taktik penyerang) Tj
+T* /F1 10 Tf (\(TTPs\), indikator kompromi dini \(IoC/IoA\) untuk tim SOC/SIEM, serta kerangka) Tj
+T* /F1 10 Tf (mitigasi defensif berbasis risiko yang dapat langsung diterapkan oleh praktisi,) Tj
+T* /F1 10 Tf (organisasi publik, maupun sektor swasta.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (Kata Kunci: Keamanan Siber, Nasional \(Indonesia\), J11, Mitigasi Defensif, Berita) Tj
+T* /F1 10 Tf (Insiden 2025-2026) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## 1. PENDAHULUAN DAN LANSKAP ANCAMAN) Tj
+T* /F1 10 Tf (Transformasi digital yang semakin luas di sektor pemerintahan, keuangan, kesehatan,) Tj
+T* /F1 10 Tf (telekomunikasi, dan ekonomi digital mendorong peningkatan drastis permukaan serangan) Tj
+T* /F1 10 Tf (\(attack surface\). Berita keamanan siber aktual selama 2025 hingga 2026) Tj
+T* /F1 10 Tf (memperlihatkan percepatan siklus eksploitasi kerentanan serta profesionalisasi) Tj
+T* /F1 10 Tf (ekosistem kejahatan siber berbasis layanan \(cybercrime-as-a-service\). Organisasi) Tj
+T* /F1 10 Tf (tidak lagi cukup mengandalkan pertahanan perimeter tradisional semata, melainkan) Tj
+T* /F1 10 Tf (membutuhkan pemantauan intelijen ancaman \(threat intelligence\) berkelanjutan yang) Tj
+T* /F1 10 Tf (diterjemahkan langsung ke dalam kontrol teknis dan prosedur tanggap insiden.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (Fokus utama artikel jurnal J11 ini adalah membedah dinamika insiden pada topik) Tj
+T* /F1 10 Tf (Berita Nasional: Pemantauan Anomali Trafik Siber Indonesia dan Peringatan Dini BSSN,) Tj
+T* /F1 10 Tf (mengevaluasi akar penyebab kegagalan pertahanan yang berulang pada kasus nyata,) Tj
+T* /F1 10 Tf (serta menyusun panduan mitigasi terukur yang selaras dengan standar internasional) Tj
+T* /F1 10 Tf (dan regulasi keamanan siber di Indonesia.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## 2. METODOLOGI KAJIAN DAN TEMUAN INSIDEN UTAMA) Tj
+T* /F1 10 Tf (Analisis dilakukan dengan menghimpun laporan insiden terverifikasi, catatan) Tj
+T* /F1 10 Tf (kerentanan \(CVE\), serta pedoman operasional tanggap insiden sepanjang 2025-2026.) Tj
+T* /F1 8.5 Tf (Halaman 1 dari 3) Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 3670 >>
+stream
+BT
+/F1 10 Tf
+48 760 Td
+14 TL
+/F1 10 Tf (Temuan empiris utama yang teridentifikasi adalah sebagai berikut:) Tj
+T* /F1 10 Tf (- Laporan pemantauan lanskap keamanan siber Indonesia mencatat ratusan juta anomali) Tj
+T* /F1 10 Tf (trafik per tahun yang didominasi aktivitas malware/trojan, pemindaian kerentanan) Tj
+T* /F1 10 Tf (otomatis, upaya eksploitasi web, dan percobaan brute force SSH/RDP.) Tj
+T* /F1 10 Tf (- BSSN secara berkala menerbitkan imbauan dan peringatan dini \(cyber security) Tj
+T* /F1 10 Tf (advisory\) ketika ditemukan kerentanan kritis berskala luas atau gelombang serangan) Tj
+T* /F1 10 Tf (baru yang menyasar instansi Indonesia.) Tj
+T* /F1 10 Tf (- Honeynet nasional dan jaringan sensor keamanan siber membantu memetakan alamat IP) Tj
+T* /F1 10 Tf (penyerang, jenis eksploitasi yang sedang tren di Indonesia, serta sektor yang paling) Tj
+T* /F1 10 Tf (banyak disasar.) Tj
+T* /F1 10 Tf (- Tantangan utama di tingkat nasional meliputi masih adanya server pemerintahan dan) Tj
+T* /F1 10 Tf (pendidikan dengan perangkat lunak web usang \(seperti CMS tidak diperbarui\) yang) Tj
+T* /F1 10 Tf (rentan terhadap perusakan tampilan situs \(web defacement\) dan penyisipan halaman) Tj
+T* /F1 10 Tf (judi online ilegal.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## 3. KRONOLOGI PERKEMBANGAN TREN 2025-2026) Tj
+T* /F1 10 Tf (Perkembangan berita dan pola serangan pada domain ini mengalami evolusi signifikan) Tj
+T* /F1 10 Tf (dari kuartal ke kuartal:) Tj
+T* /F1 10 Tf (- 2025: Peningkatan kasus penyusupan halaman judi online \(slot injection\) pada) Tj
+T* /F1 10 Tf (subdomain institusi pendidikan dan pemerintah daerah akibat celah plugin CMS dan) Tj
+T* /F1 10 Tf (kredensial panel admin lemah.) Tj
+T* /F1 10 Tf (- 2026: Percepatan konsolidasi pemantauan domain `.go.id` dan `.ac.id`, pembersihan) Tj
+T* /F1 10 Tf (celah CMS lawas, serta penguatan literasi deteksi dini di tingkat pengelola TIK) Tj
+T* /F1 10 Tf (daerah.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (Temuan lintas wilayah menegaskan adanya efek rambatan cepat \(spillover effect\):) Tj
+T* /F1 10 Tf (teknik eksploitasi atau skema penipuan siber yang pertama kali dilaporkan pada media) Tj
+T* /F1 10 Tf (keamanan siber global lazimnya segera diadaptasi ke konteks lokal Indonesia dalam) Tj
+T* /F1 10 Tf (hitungan hari hingga beberapa pekan. Oleh sebab itu, keterpaduan pemantauan sumber) Tj
+T* /F1 10 Tf (berita internasional dan nasional menjadi syarat mutlak kesiapsiagaan siber.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## 4. INDIKATOR DETEKSI SOC/SIEM DAN STRATEGI MITIGASI DEFENSIF) Tj
+T* /F1 10 Tf (### 4.1 Indikator Deteksi Dini \(SOC / SIEM / EDR\)) Tj
+T* /F1 10 Tf (Tim Security Operations Center \(SOC\) dan administrator sistem disarankan memantau) Tj
+T* /F1 10 Tf (indikator anomali berikut:) Tj
+T* /F1 10 Tf (- Munculnya direktori atau berkas PHP/HTML asing di server web serta halaman indeks) Tj
+T* /F1 10 Tf (pencarian Google yang menampilkan tautan judi online pada domain resmi.) Tj
+T* /F1 10 Tf (- Lonjakan upaya login gagal pada panel admin CMS \(`/wp-admin`, `/administrator`\)) Tj
+T* /F1 10 Tf (dan layanan SSH dari jaringan botnet.) Tj
+T* /F1 10 Tf (- Perubahan berkas `.htaccess` yang mengalihkan pengunjung dari mesin pencari menuju) Tj
+T* /F1 10 Tf (situs eksternal mencurigakan.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (### 4.2 Rekomendasi Mitigasi Teknis & Organisasional) Tj
+T* /F1 10 Tf (Berdasarkan evaluasi efektivitas pertahanan pada studi kasus insiden 2025-2026,) Tj
+T* /F1 10 Tf (langkah mitigasi prioritas yang direkomendasikan meliputi:) Tj
+T* /F1 10 Tf (- Perbarui inti sistem, tema, dan seluruh plugin CMS secara berkala; hapus plugin) Tj
+T* /F1 8.5 Tf (Halaman 2 dari 3) Tj
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 2089 >>
+stream
+BT
+/F1 10 Tf
+48 760 Td
+14 TL
+/F1 10 Tf (tidak terpakai dan audit akun administrator secara rutin.) Tj
+T* /F1 10 Tf (- Terapkan Web Application Firewall \(WAF\), batasi akses panel admin berbasis IP/VPN) Tj
+T* /F1 10 Tf (+ MFA, dan nonaktifkan eksekusi skrip di direktori unggahan \(uploads\).) Tj
+T* /F1 10 Tf (- Ikuti buletin peringatan dini BSSN/Id-SIRTII dan lakukan pemindaian kerentanan) Tj
+T* /F1 10 Tf (serta pemantauan integritas berkas web \(File Integrity Monitoring\).) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## 5. KEPATUHAN REGULASI DAN KESIMPULAN) Tj
+T* /F1 10 Tf (Pengelola domain pemerintah dan layanan publik diharapkan berkoordinasi aktif dengan) Tj
+T* /F1 10 Tf (BSSN dan CSIRT sektoral untuk pelaporan serta pemulihan insiden web defacement) Tj
+T* /F1 10 Tf (maupun intrusi server.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (Sebagai kesimpulan, penelitian pada jurnal J11 menegaskan bahwa ketahanan terhadap) Tj
+T* /F1 10 Tf (ancaman Berita Nasional: Pemantauan Anomali Trafik Siber Indonesia dan Peringatan) Tj
+T* /F1 10 Tf (Dini BSSN menuntut integrasi antara pemantauan berita kerentanan secara real-time,) Tj
+T* /F1 10 Tf (penerapan arsitektur pertahanan berlapis \(defense-in-depth\), disiplin pembaruan) Tj
+T* /F1 10 Tf (keamanan berbasis risiko, pengujian pemulihan berkala, serta koordinasi aktif dengan) Tj
+T* /F1 10 Tf (ekosistem CSIRT dan otoritas keamanan siber terkait.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## DAFTAR PUSTAKA) Tj
+T* /F1 10 Tf ([1] CISA & International Cyber Advisories, 'Threat & Vulnerability Digest \(Nasional) Tj
+T* /F1 10 Tf (\(Indonesia\)\)', 2025-2026.) Tj
+T* /F1 10 Tf ([2] Badan Siber dan Sandi Negara \(BSSN\), 'Laporan Monitoring Keamanan Siber) Tj
+T* /F1 10 Tf (Indonesia & Panduan CSIRT', 2025-2026.) Tj
+T* /F1 10 Tf ([3] NIST, 'Cybersecurity Framework \(CSF\) 2.0 & Computer Security Incident Handling) Tj
+T* /F1 10 Tf (Guide \(SP 800-61\)', 2024.) Tj
+T* /F1 10 Tf ([4] Pemerintah Republik Indonesia, 'UU Nomor 27 Tahun 2022 tentang Pelindungan Data) Tj
+T* /F1 10 Tf (Pribadi \(UU PDP\)', 2022.) Tj
+T* /F1 8.5 Tf (Halaman 3 dari 3) Tj
+ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000128 00000 n 
+0000000198 00000 n 
+0000000273 00000 n 
+0000003986 00000 n 
+0000004122 00000 n 
+0000007844 00000 n 
+0000007980 00000 n 
+0000010121 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+10258
+%%EOF

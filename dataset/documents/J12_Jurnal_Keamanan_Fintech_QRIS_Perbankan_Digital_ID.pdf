@@ -1,0 +1,192 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 3688 >>
+stream
+BT
+/F1 10 Tf
+48 760 Td
+14 TL
+/F2 10.5 Tf (BERITA NASIONAL: KEAMANAN SIBER FINTECH, DOMPET DIGITAL, QRIS, DAN PERBANKAN) Tj
+T* /F2 10.5 Tf (DIGITAL INDONESIA) Tj
+T* /F1 10 Tf (------------------------------------------------------------------------------) Tj
+T* /F1 10 Tf (Jurnal Teknologi Finansial & Keamanan Digital Indonesia | Vol. 4, No. 2, Agustus) Tj
+T* /F1 10 Tf (2026, hlm. 28-42 | Penulis: C. Wulandari & H. Wibowo | Cakupan: Nasional) Tj
+T* /F1 10 Tf (\(Indonesia\) | Kode: J12) Tj
+T* /F1 10 Tf (==============================================================================) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## ABSTRAK) Tj
+T* /F1 10 Tf (Rangkuman berita keamanan siber sektor jasa keuangan Indonesia sepanjang 2025-2026) Tj
+T* /F1 10 Tf (meliputi pengamanan transaksi QRIS dan mobile banking, pencegahan pengambilalihan) Tj
+T* /F1 10 Tf (akun \(account takeover\), penipuan social engineering call center palsu, serta) Tj
+T* /F1 10 Tf (penerapan autentikasi adaptif.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (Penelitian ini mengkaji secara sistematis perkembangan berita insiden keamanan siber) Tj
+T* /F1 10 Tf (nasional \(indonesia\) sepanjang periode 2025-2026 melalui pendekatan studi dokumenter) Tj
+T* /F1 10 Tf (lintas buletin advisori internasional \(The Hacker News, BleepingComputer,) Tj
+T* /F1 10 Tf (SecurityWeek, Dark Reading, CISA KEV, SANS ISC\) dan pemantauan keamanan siber) Tj
+T* /F1 10 Tf (nasional Indonesia \(BSSN, CSIRT sektoral, CNN Indonesia Teknologi, CNBC Indonesia) Tj
+T* /F1 10 Tf (Tech, Antara Tekno, detikInet\). Hasil kajian merumuskan pemetaan taktik penyerang) Tj
+T* /F1 10 Tf (\(TTPs\), indikator kompromi dini \(IoC/IoA\) untuk tim SOC/SIEM, serta kerangka) Tj
+T* /F1 10 Tf (mitigasi defensif berbasis risiko yang dapat langsung diterapkan oleh praktisi,) Tj
+T* /F1 10 Tf (organisasi publik, maupun sektor swasta.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (Kata Kunci: Keamanan Siber, Nasional \(Indonesia\), J12, Mitigasi Defensif, Berita) Tj
+T* /F1 10 Tf (Insiden 2025-2026) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## 1. PENDAHULUAN DAN LANSKAP ANCAMAN) Tj
+T* /F1 10 Tf (Transformasi digital yang semakin luas di sektor pemerintahan, keuangan, kesehatan,) Tj
+T* /F1 10 Tf (telekomunikasi, dan ekonomi digital mendorong peningkatan drastis permukaan serangan) Tj
+T* /F1 10 Tf (\(attack surface\). Berita keamanan siber aktual selama 2025 hingga 2026) Tj
+T* /F1 10 Tf (memperlihatkan percepatan siklus eksploitasi kerentanan serta profesionalisasi) Tj
+T* /F1 10 Tf (ekosistem kejahatan siber berbasis layanan \(cybercrime-as-a-service\). Organisasi) Tj
+T* /F1 10 Tf (tidak lagi cukup mengandalkan pertahanan perimeter tradisional semata, melainkan) Tj
+T* /F1 10 Tf (membutuhkan pemantauan intelijen ancaman \(threat intelligence\) berkelanjutan yang) Tj
+T* /F1 10 Tf (diterjemahkan langsung ke dalam kontrol teknis dan prosedur tanggap insiden.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (Fokus utama artikel jurnal J12 ini adalah membedah dinamika insiden pada topik) Tj
+T* /F1 10 Tf (Berita Nasional: Keamanan Siber Fintech, Dompet Digital, QRIS, dan Perbankan Digital) Tj
+T* /F1 10 Tf (Indonesia, mengevaluasi akar penyebab kegagalan pertahanan yang berulang pada kasus) Tj
+T* /F1 10 Tf (nyata, serta menyusun panduan mitigasi terukur yang selaras dengan standar) Tj
+T* /F1 10 Tf (internasional dan regulasi keamanan siber di Indonesia.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## 2. METODOLOGI KAJIAN DAN TEMUAN INSIDEN UTAMA) Tj
+T* /F1 10 Tf (Analisis dilakukan dengan menghimpun laporan insiden terverifikasi, catatan) Tj
+T* /F1 10 Tf (kerentanan \(CVE\), serta pedoman operasional tanggap insiden sepanjang 2025-2026.) Tj
+T* /F1 8.5 Tf (Halaman 1 dari 3) Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 3637 >>
+stream
+BT
+/F1 10 Tf
+48 760 Td
+14 TL
+/F1 10 Tf (Temuan empiris utama yang teridentifikasi adalah sebagai berikut:) Tj
+T* /F1 10 Tf (- Pertumbuhan pesat pembayaran digital Indonesia \(mobile banking, dompet digital,) Tj
+T* /F1 10 Tf (dan QRIS\) diikuti meningkatnya upaya penipuan rekayasa sosial seperti akun media) Tj
+T* /F1 10 Tf (sosial layanan pelanggan palsu, penggantian stiker QRIS palsu, dan phishing tautan) Tj
+T* /F1 10 Tf (promo.) Tj
+T* /F1 10 Tf (- Serangan account takeover \(ATO\) pada layanan fintech umumnya memanfaatkan) Tj
+T* /F1 10 Tf (kombinasi credential stuffing \(penggunaan ulang kata sandi bocor dari layanan lain\)) Tj
+T* /F1 10 Tf (dan pencurian OTP via social engineering.) Tj
+T* /F1 10 Tf (- Industri perbankan dan fintech Indonesia semakin mengadopsi deteksi penipuan) Tj
+T* /F1 10 Tf (berbasis machine learning \(Fraud Detection System / FDS\) untuk memblokir transaksi) Tj
+T* /F1 10 Tf (anomali berdasarkan lokasi, perangkat, dan pola kebiasaan pengguna.) Tj
+T* /F1 10 Tf (- Edukasi konsisten 'Jangan Pernah Bagikan OTP, PIN, CVV, dan Kata Sandi' serta) Tj
+T* /F1 10 Tf (verifikasi kanal resmi bercentang biru tetap menjadi garis pertahanan pertama bagi) Tj
+T* /F1 10 Tf (nasabah.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## 3. KRONOLOGI PERKEMBANGAN TREN 2025-2026) Tj
+T* /F1 10 Tf (Perkembangan berita dan pola serangan pada domain ini mengalami evolusi signifikan) Tj
+T* /F1 10 Tf (dari kuartal ke kuartal:) Tj
+T* /F1 10 Tf (- 2025: Penguatan mekanisme verifikasi merchant QRIS dan pemblokiran cepat situs) Tj
+T* /F1 10 Tf (phishing yang mencatut nama bank nasional serta dompet digital.) Tj
+T* /F1 10 Tf (- 2026: Ekspansi autentikasi biometrik terikat perangkat dan sistem pelaporan) Tj
+T* /F1 10 Tf (terpadu anti-scam keuangan nasional untuk mempercepat pembekuan dana hasil kejahatan) Tj
+T* /F1 10 Tf (siber.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (Temuan lintas wilayah menegaskan adanya efek rambatan cepat \(spillover effect\):) Tj
+T* /F1 10 Tf (teknik eksploitasi atau skema penipuan siber yang pertama kali dilaporkan pada media) Tj
+T* /F1 10 Tf (keamanan siber global lazimnya segera diadaptasi ke konteks lokal Indonesia dalam) Tj
+T* /F1 10 Tf (hitungan hari hingga beberapa pekan. Oleh sebab itu, keterpaduan pemantauan sumber) Tj
+T* /F1 10 Tf (berita internasional dan nasional menjadi syarat mutlak kesiapsiagaan siber.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## 4. INDIKATOR DETEKSI SOC/SIEM DAN STRATEGI MITIGASI DEFENSIF) Tj
+T* /F1 10 Tf (### 4.1 Indikator Deteksi Dini \(SOC / SIEM / EDR\)) Tj
+T* /F1 10 Tf (Tim Security Operations Center \(SOC\) dan administrator sistem disarankan memantau) Tj
+T* /F1 10 Tf (indikator anomali berikut:) Tj
+T* /F1 10 Tf (- Akun media sosial atau nomor WhatsApp yang mengaku sebagai customer service) Tj
+T* /F1 10 Tf (bank/fintech lalu meminta nasabah mengisi formulir tautan luar yang menanyakan PIN,) Tj
+T* /F1 10 Tf (password, atau kode OTP.) Tj
+T* /F1 10 Tf (- Stiker QRIS fisik di tempat umum yang tertempel miring atau menimpa kode asli,) Tj
+T* /F1 10 Tf (serta nama merchant tujuan pada layar konfirmasi berbeda dengan nama toko.) Tj
+T* /F1 10 Tf (- Percobaan login akun keuangan dari perangkat baru di lokasi geografis yang tidak) Tj
+T* /F1 10 Tf (wajar.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (### 4.2 Rekomendasi Mitigasi Teknis & Organisasional) Tj
+T* /F1 10 Tf (Berdasarkan evaluasi efektivitas pertahanan pada studi kasus insiden 2025-2026,) Tj
+T* /F1 10 Tf (langkah mitigasi prioritas yang direkomendasikan meliputi:) Tj
+T* /F1 10 Tf (- Selalu periksa nama penerima/merchant pada layar aplikasi sebelum mengonfirmasi) Tj
+T* /F1 8.5 Tf (Halaman 2 dari 3) Tj
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 2063 >>
+stream
+BT
+/F1 10 Tf
+48 760 Td
+14 TL
+/F1 10 Tf (pembayaran QRIS dan gunakan hanya kanal resmi bank/fintech.) Tj
+T* /F1 10 Tf (- Gunakan kata sandi unik berbeda di setiap akun keuangan, aktifkan autentikasi) Tj
+T* /F1 10 Tf (biometrik serta notifikasi transaksi real-time.) Tj
+T* /F1 10 Tf (- Penyedia layanan fintech wajib menerapkan rate limiting login, deteksi perangkat) Tj
+T* /F1 10 Tf (mencurigakan, FDS real-time, serta enkripsi komunikasi API dengan certificate) Tj
+T* /F1 10 Tf (pinning.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## 5. KEPATUHAN REGULASI DAN KESIMPULAN) Tj
+T* /F1 10 Tf (Pengamanan layanan pembayaran dan perbankan digital mengacu pada regulasi Bank) Tj
+T* /F1 10 Tf (Indonesia, POJK Ketahanan dan Keamanan Siber, serta UU Pelindungan Data Pribadi.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (Sebagai kesimpulan, penelitian pada jurnal J12 menegaskan bahwa ketahanan terhadap) Tj
+T* /F1 10 Tf (ancaman Berita Nasional: Keamanan Siber Fintech, Dompet Digital, QRIS, dan Perbankan) Tj
+T* /F1 10 Tf (Digital Indonesia menuntut integrasi antara pemantauan berita kerentanan secara) Tj
+T* /F1 10 Tf (real-time, penerapan arsitektur pertahanan berlapis \(defense-in-depth\), disiplin) Tj
+T* /F1 10 Tf (pembaruan keamanan berbasis risiko, pengujian pemulihan berkala, serta koordinasi) Tj
+T* /F1 10 Tf (aktif dengan ekosistem CSIRT dan otoritas keamanan siber terkait.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## DAFTAR PUSTAKA) Tj
+T* /F1 10 Tf ([1] CISA & International Cyber Advisories, 'Threat & Vulnerability Digest \(Nasional) Tj
+T* /F1 10 Tf (\(Indonesia\)\)', 2025-2026.) Tj
+T* /F1 10 Tf ([2] Badan Siber dan Sandi Negara \(BSSN\), 'Laporan Monitoring Keamanan Siber) Tj
+T* /F1 10 Tf (Indonesia & Panduan CSIRT', 2025-2026.) Tj
+T* /F1 10 Tf ([3] NIST, 'Cybersecurity Framework \(CSF\) 2.0 & Computer Security Incident Handling) Tj
+T* /F1 10 Tf (Guide \(SP 800-61\)', 2024.) Tj
+T* /F1 10 Tf ([4] Pemerintah Republik Indonesia, 'UU Nomor 27 Tahun 2022 tentang Pelindungan Data) Tj
+T* /F1 10 Tf (Pribadi \(UU PDP\)', 2022.) Tj
+T* /F1 8.5 Tf (Halaman 3 dari 3) Tj
+ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000128 00000 n 
+0000000198 00000 n 
+0000000273 00000 n 
+0000004013 00000 n 
+0000004149 00000 n 
+0000007838 00000 n 
+0000007974 00000 n 
+0000010089 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+10226
+%%EOF

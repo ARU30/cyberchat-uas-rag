@@ -1,0 +1,203 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 3738 >>
+stream
+BT
+/F1 10 Tf
+48 760 Td
+14 TL
+/F2 10.5 Tf (JURNAL TATA KELOLA KEAMANAN SIBER NASIONAL: IMPLEMENTASI UU PDP, PERAN BSSN,) Tj
+T* /F2 10.5 Tf (DAN EKOSISTEM CSIRT) Tj
+T* /F1 10 Tf (------------------------------------------------------------------------------) Tj
+T* /F1 10 Tf (Jurnal Regulasi & Tata Kelola Siber Indonesia \(JRTSI\) | Vol. 5, No. 1, Mei 2026,) Tj
+T* /F1 10 Tf (hlm. 10-24 | Penulis: I. Suryani, A. Fauzi, & D. Permana | Cakupan: Nasional) Tj
+T* /F1 10 Tf (\(Indonesia\) | Kode: J06) Tj
+T* /F1 10 Tf (==============================================================================) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## ABSTRAK) Tj
+T* /F1 10 Tf (Artikel ini membahas perkembangan kebijakan dan regulasi keamanan siber nasional) Tj
+T* /F1 10 Tf (Indonesia pasca berlakunya penuh Undang-Undang Nomor 27 Tahun 2022 tentang) Tj
+T* /F1 10 Tf (Pelindungan Data Pribadi \(UU PDP\), peran Badan Siber dan Sandi Negara \(BSSN\),) Tj
+T* /F1 10 Tf (kewajiban penunjukan Data Protection Officer \(DPO\), serta koordinasi CSIRT.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (Penelitian ini mengkaji secara sistematis perkembangan berita insiden keamanan siber) Tj
+T* /F1 10 Tf (nasional \(indonesia\) sepanjang periode 2025-2026 melalui pendekatan studi dokumenter) Tj
+T* /F1 10 Tf (lintas buletin advisori internasional \(The Hacker News, BleepingComputer,) Tj
+T* /F1 10 Tf (SecurityWeek, Dark Reading, CISA KEV, SANS ISC\) dan pemantauan keamanan siber) Tj
+T* /F1 10 Tf (nasional Indonesia \(BSSN, CSIRT sektoral, CNN Indonesia Teknologi, CNBC Indonesia) Tj
+T* /F1 10 Tf (Tech, Antara Tekno, detikInet\). Hasil kajian merumuskan pemetaan taktik penyerang) Tj
+T* /F1 10 Tf (\(TTPs\), indikator kompromi dini \(IoC/IoA\) untuk tim SOC/SIEM, serta kerangka) Tj
+T* /F1 10 Tf (mitigasi defensif berbasis risiko yang dapat langsung diterapkan oleh praktisi,) Tj
+T* /F1 10 Tf (organisasi publik, maupun sektor swasta.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (Kata Kunci: Keamanan Siber, Nasional \(Indonesia\), J06, Mitigasi Defensif, Berita) Tj
+T* /F1 10 Tf (Insiden 2025-2026) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## 1. PENDAHULUAN DAN LANSKAP ANCAMAN) Tj
+T* /F1 10 Tf (Transformasi digital yang semakin luas di sektor pemerintahan, keuangan, kesehatan,) Tj
+T* /F1 10 Tf (telekomunikasi, dan ekonomi digital mendorong peningkatan drastis permukaan serangan) Tj
+T* /F1 10 Tf (\(attack surface\). Berita keamanan siber aktual selama 2025 hingga 2026) Tj
+T* /F1 10 Tf (memperlihatkan percepatan siklus eksploitasi kerentanan serta profesionalisasi) Tj
+T* /F1 10 Tf (ekosistem kejahatan siber berbasis layanan \(cybercrime-as-a-service\). Organisasi) Tj
+T* /F1 10 Tf (tidak lagi cukup mengandalkan pertahanan perimeter tradisional semata, melainkan) Tj
+T* /F1 10 Tf (membutuhkan pemantauan intelijen ancaman \(threat intelligence\) berkelanjutan yang) Tj
+T* /F1 10 Tf (diterjemahkan langsung ke dalam kontrol teknis dan prosedur tanggap insiden.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (Fokus utama artikel jurnal J06 ini adalah membedah dinamika insiden pada topik) Tj
+T* /F1 10 Tf (Jurnal Tata Kelola Keamanan Siber Nasional: Implementasi UU PDP, Peran BSSN, dan) Tj
+T* /F1 10 Tf (Ekosistem CSIRT, mengevaluasi akar penyebab kegagalan pertahanan yang berulang pada) Tj
+T* /F1 10 Tf (kasus nyata, serta menyusun panduan mitigasi terukur yang selaras dengan standar) Tj
+T* /F1 10 Tf (internasional dan regulasi keamanan siber di Indonesia.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## 2. METODOLOGI KAJIAN DAN TEMUAN INSIDEN UTAMA) Tj
+T* /F1 10 Tf (Analisis dilakukan dengan menghimpun laporan insiden terverifikasi, catatan) Tj
+T* /F1 10 Tf (kerentanan \(CVE\), serta pedoman operasional tanggap insiden sepanjang 2025-2026.) Tj
+T* /F1 8.5 Tf (Halaman 1 dari 3) Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 3740 >>
+stream
+BT
+/F1 10 Tf
+48 760 Td
+14 TL
+/F1 10 Tf (Temuan empiris utama yang teridentifikasi adalah sebagai berikut:) Tj
+T* /F1 10 Tf (- Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi \(UU PDP\) telah) Tj
+T* /F1 10 Tf (memasuki masa berlaku penuh sejak Oktober 2024 dan menjadi tonggak utama) Tj
+T* /F1 10 Tf (akuntabilitas perlindungan data di Indonesia pada 2025-2026.) Tj
+T* /F1 10 Tf (- UU PDP mengatur kewajiban pengendali data melaporkan insiden kebocoran data) Tj
+T* /F1 10 Tf (maksimal 3x24 jam \(72 jam\) serta ancaman sanksi administratif denda hingga maksimal) Tj
+T* /F1 10 Tf (2 persen dari pendapatan tahunan atau penerimaan tahunan terhadap variabel) Tj
+T* /F1 10 Tf (pelanggaran.) Tj
+T* /F1 10 Tf (- Selain sanksi administratif, UU PDP menetapkan sanksi pidana atas pengumpulan,) Tj
+T* /F1 10 Tf (pengungkapan, dan penggunaan data pribadi secara melawan hukum maupun pemalsuan data) Tj
+T* /F1 10 Tf (pribadi.) Tj
+T* /F1 10 Tf (- Badan Siber dan Sandi Negara \(BSSN\) melalui National Cyber Security Operations) Tj
+T* /F1 10 Tf (Center \(NCSOC\) dan jaringan Computer Security Incident Response Team \(CSIRT\)) Tj
+T* /F1 10 Tf (sektoral/organisasi mengoordinasikan peringatan dini anomali trafik dan penanganan) Tj
+T* /F1 10 Tf (insiden nasional.) Tj
+T* /F1 10 Tf (- Organisasi yang memproses data pribadi berskala besar atau bersifat spesifik) Tj
+T* /F1 10 Tf (\(seperti data kesehatan, keuangan, dan biometrik\) wajib menunjuk Pejabat Pelindungan) Tj
+T* /F1 10 Tf (Data Pribadi \(Data Protection Officer / DPO\) serta melaksanakan Data Protection) Tj
+T* /F1 10 Tf (Impact Assessment \(DPIA\).) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## 3. KRONOLOGI PERKEMBANGAN TREN 2025-2026) Tj
+T* /F1 10 Tf (Perkembangan berita dan pola serangan pada domain ini mengalami evolusi signifikan) Tj
+T* /F1 10 Tf (dari kuartal ke kuartal:) Tj
+T* /F1 10 Tf (- Oktober 2024: Berakhirnya masa transisi dua tahun UU PDP sehingga seluruh) Tj
+T* /F1 10 Tf (pengendali dan prosesor data wajib mematuhi ketentuan pelindungan data.) Tj
+T* /F1 10 Tf (- 2025: Perluasan pembentukan CSIRT pada kementerian, lembaga daerah, sektor) Tj
+T* /F1 10 Tf (keuangan, energi, transportasi, dan kesehatan yang terregister di BSSN.) Tj
+T* /F1 10 Tf (- 2026: Peningkatan audit kesiapan kepatuhan UU PDP, penyusunan peraturan turunan) Tj
+T* /F1 10 Tf (kelembagaan otoritas PDP, serta penguatan standar pengamanan Infrastruktur Informasi) Tj
+T* /F1 10 Tf (Vital \(IIV\).) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (Temuan lintas wilayah menegaskan adanya efek rambatan cepat \(spillover effect\):) Tj
+T* /F1 10 Tf (teknik eksploitasi atau skema penipuan siber yang pertama kali dilaporkan pada media) Tj
+T* /F1 10 Tf (keamanan siber global lazimnya segera diadaptasi ke konteks lokal Indonesia dalam) Tj
+T* /F1 10 Tf (hitungan hari hingga beberapa pekan. Oleh sebab itu, keterpaduan pemantauan sumber) Tj
+T* /F1 10 Tf (berita internasional dan nasional menjadi syarat mutlak kesiapsiagaan siber.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## 4. INDIKATOR DETEKSI SOC/SIEM DAN STRATEGI MITIGASI DEFENSIF) Tj
+T* /F1 10 Tf (### 4.1 Indikator Deteksi Dini \(SOC / SIEM / EDR\)) Tj
+T* /F1 10 Tf (Tim Security Operations Center \(SOC\) dan administrator sistem disarankan memantau) Tj
+T* /F1 10 Tf (indikator anomali berikut:) Tj
+T* /F1 10 Tf (- Ketiadaan inventaris pemetaan aliran data pribadi \(Record of Processing Activities) Tj
+T* /F1 10 Tf (/ RoPA\) dan mekanisme persetujuan eksplisit pengguna.) Tj
+T* /F1 10 Tf (- Tidak adanya prosedur tanggap insiden terdokumentasi yang mampu memenuhi tenggat) Tj
+T* /F1 10 Tf (notifikasi 3x24 jam.) Tj
+T* /F1 10 Tf (- Penyimpanan data pribadi spesifik \(NIK, rekam medis, data biometrik\) tanpa) Tj
+T* /F1 8.5 Tf (Halaman 2 dari 3) Tj
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 2953 >>
+stream
+BT
+/F1 10 Tf
+48 760 Td
+14 TL
+/F1 10 Tf (enkripsi memadai dan tanpa pembatasan akses berbasis peran.) Tj
+T* /F1 10 Tf (- Ketiadaan saluran pelaporan kerentanan \(Vulnerability Disclosure Policy\) atau) Tj
+T* /F1 10 Tf (kontak CSIRT resmi organisasi.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (### 4.2 Rekomendasi Mitigasi Teknis & Organisasional) Tj
+T* /F1 10 Tf (Berdasarkan evaluasi efektivitas pertahanan pada studi kasus insiden 2025-2026,) Tj
+T* /F1 10 Tf (langkah mitigasi prioritas yang direkomendasikan meliputi:) Tj
+T* /F1 10 Tf (- Lakukan pemetaan data pribadi menyeluruh \(RoPA\), terapkan prinsip data) Tj
+T* /F1 10 Tf (minimization, serta enkripsi kuat pada data sensitif baik saat transit maupun saat) Tj
+T* /F1 10 Tf (diam.) Tj
+T* /F1 10 Tf (- Tunjuk Pejabat Pelindungan Data Pribadi \(DPO\) dan jalankan penilaian dampak) Tj
+T* /F1 10 Tf (pelindungan data \(DPIA\) sebelum meluncurkan layanan digital baru.) Tj
+T* /F1 10 Tf (- Bentuk atau integrasikan tim tanggap insiden \(CSIRT\) internal dengan CSIRT) Tj
+T* /F1 10 Tf (sektoral/BSSN dan latih skenario pelaporan insiden 3x24 jam secara berkala.) Tj
+T* /F1 10 Tf (- Terapkan standar manajemen keamanan informasi SNI ISO/IEC 27001 dan audit) Tj
+T* /F1 10 Tf (pengujian penetrasi berkala terhadap sistem elektronik publik.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## 5. KEPATUHAN REGULASI DAN KESIMPULAN) Tj
+T* /F1 10 Tf (Rujukan hukum nasional utama mencakup UU No. 27 Tahun 2022 tentang Pelindungan Data) Tj
+T* /F1 10 Tf (Pribadi, UU ITE beserta perubahannya, PP No. 71 Tahun 2019 \(PSTE\), serta Perpres No.) Tj
+T* /F1 10 Tf (82 Tahun 2022 tentang Pelindungan Infrastruktur Informasi Vital.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (Sebagai kesimpulan, penelitian pada jurnal J06 menegaskan bahwa ketahanan terhadap) Tj
+T* /F1 10 Tf (ancaman Jurnal Tata Kelola Keamanan Siber Nasional: Implementasi UU PDP, Peran BSSN,) Tj
+T* /F1 10 Tf (dan Ekosistem CSIRT menuntut integrasi antara pemantauan berita kerentanan secara) Tj
+T* /F1 10 Tf (real-time, penerapan arsitektur pertahanan berlapis \(defense-in-depth\), disiplin) Tj
+T* /F1 10 Tf (pembaruan keamanan berbasis risiko, pengujian pemulihan berkala, serta koordinasi) Tj
+T* /F1 10 Tf (aktif dengan ekosistem CSIRT dan otoritas keamanan siber terkait.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## DAFTAR PUSTAKA) Tj
+T* /F1 10 Tf ([1] CISA & International Cyber Advisories, 'Threat & Vulnerability Digest \(Nasional) Tj
+T* /F1 10 Tf (\(Indonesia\)\)', 2025-2026.) Tj
+T* /F1 10 Tf ([2] Badan Siber dan Sandi Negara \(BSSN\), 'Laporan Monitoring Keamanan Siber) Tj
+T* /F1 10 Tf (Indonesia & Panduan CSIRT', 2025-2026.) Tj
+T* /F1 10 Tf ([3] NIST, 'Cybersecurity Framework \(CSF\) 2.0 & Computer Security Incident Handling) Tj
+T* /F1 10 Tf (Guide \(SP 800-61\)', 2024.) Tj
+T* /F1 10 Tf ([4] Pemerintah Republik Indonesia, 'UU Nomor 27 Tahun 2022 tentang Pelindungan Data) Tj
+T* /F1 10 Tf (Pribadi \(UU PDP\)', 2022.) Tj
+T* /F1 8.5 Tf (Halaman 3 dari 3) Tj
+ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000128 00000 n 
+0000000198 00000 n 
+0000000273 00000 n 
+0000004063 00000 n 
+0000004199 00000 n 
+0000007991 00000 n 
+0000008127 00000 n 
+0000011132 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+11269
+%%EOF

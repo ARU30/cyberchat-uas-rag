@@ -1,0 +1,203 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 3752 >>
+stream
+BT
+/F1 10 Tf
+48 760 Td
+14 TL
+/F2 10.5 Tf (JURNAL ANALISIS PHISHING BERKEDOK FILE APK, REKAYASA SOSIAL, DAN KEAMANAN) Tj
+T* /F2 10.5 Tf (PERBANKAN DIGITAL INDONESIA) Tj
+T* /F1 10 Tf (------------------------------------------------------------------------------) Tj
+T* /F1 10 Tf (Jurnal Keamanan Informasi & Transaksi Digital \(JKITD\) | Vol. 6, No. 2, Maret 2026,) Tj
+T* /F1 10 Tf (hlm. 41-54 | Penulis: N. Lestari, B. Santoso, & F. Hidayat | Cakupan: Nasional) Tj
+T* /F1 10 Tf (\(Indonesia\) | Kode: J03) Tj
+T* /F1 10 Tf (==============================================================================) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## ABSTRAK) Tj
+T* /F1 10 Tf (Penelitian ini mengulas modus penipuan siber paling marak di Indonesia sepanjang) Tj
+T* /F1 10 Tf (2025-2026, yakni penyebaran file Android Package Kit \(APK\) berbahaya berkedok) Tj
+T* /F1 10 Tf (undangan pernikahan, tagihan kurir, surat tilang elektronik \(e-Tilang\), dan dokumen) Tj
+T* /F1 10 Tf (pajak untuk menyadap SMS OTP serta membobol rekening mobile banking.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (Penelitian ini mengkaji secara sistematis perkembangan berita insiden keamanan siber) Tj
+T* /F1 10 Tf (nasional \(indonesia\) sepanjang periode 2025-2026 melalui pendekatan studi dokumenter) Tj
+T* /F1 10 Tf (lintas buletin advisori internasional \(The Hacker News, BleepingComputer,) Tj
+T* /F1 10 Tf (SecurityWeek, Dark Reading, CISA KEV, SANS ISC\) dan pemantauan keamanan siber) Tj
+T* /F1 10 Tf (nasional Indonesia \(BSSN, CSIRT sektoral, CNN Indonesia Teknologi, CNBC Indonesia) Tj
+T* /F1 10 Tf (Tech, Antara Tekno, detikInet\). Hasil kajian merumuskan pemetaan taktik penyerang) Tj
+T* /F1 10 Tf (\(TTPs\), indikator kompromi dini \(IoC/IoA\) untuk tim SOC/SIEM, serta kerangka) Tj
+T* /F1 10 Tf (mitigasi defensif berbasis risiko yang dapat langsung diterapkan oleh praktisi,) Tj
+T* /F1 10 Tf (organisasi publik, maupun sektor swasta.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (Kata Kunci: Keamanan Siber, Nasional \(Indonesia\), J03, Mitigasi Defensif, Berita) Tj
+T* /F1 10 Tf (Insiden 2025-2026) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## 1. PENDAHULUAN DAN LANSKAP ANCAMAN) Tj
+T* /F1 10 Tf (Transformasi digital yang semakin luas di sektor pemerintahan, keuangan, kesehatan,) Tj
+T* /F1 10 Tf (telekomunikasi, dan ekonomi digital mendorong peningkatan drastis permukaan serangan) Tj
+T* /F1 10 Tf (\(attack surface\). Berita keamanan siber aktual selama 2025 hingga 2026) Tj
+T* /F1 10 Tf (memperlihatkan percepatan siklus eksploitasi kerentanan serta profesionalisasi) Tj
+T* /F1 10 Tf (ekosistem kejahatan siber berbasis layanan \(cybercrime-as-a-service\). Organisasi) Tj
+T* /F1 10 Tf (tidak lagi cukup mengandalkan pertahanan perimeter tradisional semata, melainkan) Tj
+T* /F1 10 Tf (membutuhkan pemantauan intelijen ancaman \(threat intelligence\) berkelanjutan yang) Tj
+T* /F1 10 Tf (diterjemahkan langsung ke dalam kontrol teknis dan prosedur tanggap insiden.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (Fokus utama artikel jurnal J03 ini adalah membedah dinamika insiden pada topik) Tj
+T* /F1 10 Tf (Jurnal Analisis Phishing Berkedok File APK, Rekayasa Sosial, dan Keamanan Perbankan) Tj
+T* /F1 10 Tf (Digital Indonesia, mengevaluasi akar penyebab kegagalan pertahanan yang berulang) Tj
+T* /F1 10 Tf (pada kasus nyata, serta menyusun panduan mitigasi terukur yang selaras dengan) Tj
+T* /F1 10 Tf (standar internasional dan regulasi keamanan siber di Indonesia.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## 2. METODOLOGI KAJIAN DAN TEMUAN INSIDEN UTAMA) Tj
+T* /F1 10 Tf (Analisis dilakukan dengan menghimpun laporan insiden terverifikasi, catatan) Tj
+T* /F1 10 Tf (kerentanan \(CVE\), serta pedoman operasional tanggap insiden sepanjang 2025-2026.) Tj
+T* /F1 8.5 Tf (Halaman 1 dari 3) Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 3723 >>
+stream
+BT
+/F1 10 Tf
+48 760 Td
+14 TL
+/F1 10 Tf (Temuan empiris utama yang teridentifikasi adalah sebagai berikut:) Tj
+T* /F1 10 Tf (- Kampanye phishing APK di Indonesia memanfaatkan aplikasi pesan instan populer) Tj
+T* /F1 10 Tf (dengan menyamarkan berkas berbahaya sebagai foto resi pengiriman paket, undangan) Tj
+T* /F1 10 Tf (digital, formulir pembaruan tarif bank, atau dokumen pajak.) Tj
+T* /F1 10 Tf (- Setelah korban mengizinkan pemasangan aplikasi dari sumber tidak dikenal) Tj
+T* /F1 10 Tf (\(sideloading\), malware APK meminta izin akses sensitif seperti READ_SMS,) Tj
+T* /F1 10 Tf (RECEIVE_SMS, dan Accessibility Service.) Tj
+T* /F1 10 Tf (- Dengan izin pembacaan SMS tersebut, kode One-Time Password \(OTP\) perbankan dan) Tj
+T* /F1 10 Tf (dompet digital secara otomatis diteruskan diam-diam ke server Telegram atau bot) Tj
+T* /F1 10 Tf (command-and-control milik pelaku.) Tj
+T* /F1 10 Tf (- Evolusi terbaru pada 2025-2026 mengombinasikan phishing APK dengan teknik screen) Tj
+T* /F1 10 Tf (overlay palsu dan eksploitasi layanan aksesibilitas Android untuk mengambil alih) Tj
+T* /F1 10 Tf (kendali layar jarak jauh \(ATS / Automated Transfer System\).) Tj
+T* /F1 10 Tf (- CSIRT sektor keuangan dan otoritas perbankan Indonesia mendorong migrasi otorisasi) Tj
+T* /F1 10 Tf (transaksi dari SMS OTP menuju autentikasi dalam aplikasi \(in-app approval\) berbasis) Tj
+T* /F1 10 Tf (biometrik dan FIDO2/Passkey.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## 3. KRONOLOGI PERKEMBANGAN TREN 2025-2026) Tj
+T* /F1 10 Tf (Perkembangan berita dan pola serangan pada domain ini mengalami evolusi signifikan) Tj
+T* /F1 10 Tf (dari kuartal ke kuartal:) Tj
+T* /F1 10 Tf (- 2024-2025: Dominasi modus APK resi kurir dan undangan digital yang menyasar) Tj
+T* /F1 10 Tf (nasabah ritel di seluruh provinsi Indonesia.) Tj
+T* /F1 10 Tf (- Akhir 2025: Muncul varian APK berkedok surat pemberitahuan pajak) Tj
+T* /F1 10 Tf (\(e-Faktur/Coretax\) dan tagihan BPJS/PLN yang menyasar pelaku usaha dan pegawai) Tj
+T* /F1 10 Tf (kantoran.) Tj
+T* /F1 10 Tf (- 2026: Peningkatan perlindungan Google Play Protect terhadap sideloading aplikasi) Tj
+T* /F1 10 Tf (berizin sensitif serta kampanye literasi digital nasional bersama BSSN, Komdigi, dan) Tj
+T* /F1 10 Tf (perbankan.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (Temuan lintas wilayah menegaskan adanya efek rambatan cepat \(spillover effect\):) Tj
+T* /F1 10 Tf (teknik eksploitasi atau skema penipuan siber yang pertama kali dilaporkan pada media) Tj
+T* /F1 10 Tf (keamanan siber global lazimnya segera diadaptasi ke konteks lokal Indonesia dalam) Tj
+T* /F1 10 Tf (hitungan hari hingga beberapa pekan. Oleh sebab itu, keterpaduan pemantauan sumber) Tj
+T* /F1 10 Tf (berita internasional dan nasional menjadi syarat mutlak kesiapsiagaan siber.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## 4. INDIKATOR DETEKSI SOC/SIEM DAN STRATEGI MITIGASI DEFENSIF) Tj
+T* /F1 10 Tf (### 4.1 Indikator Deteksi Dini \(SOC / SIEM / EDR\)) Tj
+T* /F1 10 Tf (Tim Security Operations Center \(SOC\) dan administrator sistem disarankan memantau) Tj
+T* /F1 10 Tf (indikator anomali berikut:) Tj
+T* /F1 10 Tf (- File kiriman di pesan instan berekstensi `.apk` walaupun judul atau ikonnya) Tj
+T* /F1 10 Tf (menyerupai dokumen PDF atau gambar.) Tj
+T* /F1 10 Tf (- Permintaan izin akses SMS, notifikasi, dan Accessibility Service oleh aplikasi) Tj
+T* /F1 10 Tf (yang tidak memiliki fungsi terkait pesan atau aksesibilitas.) Tj
+T* /F1 10 Tf (- Munculnya notifikasi transaksi perbankan tidak dikenal atau ponsel terasa) Tj
+T* /F1 10 Tf (panas/melambat disertai penggunaan data latar belakang tinggi.) Tj
+T* /F1 10 Tf (- Penerimaan tautan situs login tiruan \(typosquatting\) yang mendesak korban segera) Tj
+T* /F1 8.5 Tf (Halaman 2 dari 3) Tj
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 2908 >>
+stream
+BT
+/F1 10 Tf
+48 760 Td
+14 TL
+/F1 10 Tf (memasukkan PIN, kata sandi, atau kode OTP.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (### 4.2 Rekomendasi Mitigasi Teknis & Organisasional) Tj
+T* /F1 10 Tf (Berdasarkan evaluasi efektivitas pertahanan pada studi kasus insiden 2025-2026,) Tj
+T* /F1 10 Tf (langkah mitigasi prioritas yang direkomendasikan meliputi:) Tj
+T* /F1 10 Tf (- Jangan pernah mengunduh atau memasang file `.apk` yang dikirim melalui pesan) Tj
+T* /F1 10 Tf (instan; pastikan instalasi aplikasi hanya dari Google Play Store atau Apple App) Tj
+T* /F1 10 Tf (Store resmi.) Tj
+T* /F1 10 Tf (- Nonaktifkan izin 'Install Unknown Apps' pada pengaturan Android dan aktifkan fitur) Tj
+T* /F1 10 Tf (keamanan Google Play Protect.) Tj
+T* /F1 10 Tf (- Untuk penyedia layanan keuangan, gantilah SMS OTP dengan autentikasi kriptografis) Tj
+T* /F1 10 Tf (dalam aplikasi \(biometrik, push token terikat perangkat, atau FIDO2/Passkey\) dan) Tj
+T* /F1 10 Tf (deteksi anomali transaksi real-time.) Tj
+T* /F1 10 Tf (- Jika terlanjur memasang APK mencurigakan, segera putuskan koneksi internet) Tj
+T* /F1 10 Tf (\(aktifkan Mode Pesawat\), hubungi call center bank untuk pemblokiran sementara, ganti) Tj
+T* /F1 10 Tf (seluruh kata sandi dari perangkat lain, dan lakukan factory reset.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## 5. KEPATUHAN REGULASI DAN KESIMPULAN) Tj
+T* /F1 10 Tf (Penguatan edukasi nasabah dan kewajiban pengamanan transaksi elektronik mengacu pada) Tj
+T* /F1 10 Tf (Peraturan OJK tentang Ketahanan dan Keamanan Siber Bank Umum serta koordinasi) Tj
+T* /F1 10 Tf (pelaporan penipuan digital nasional.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (Sebagai kesimpulan, penelitian pada jurnal J03 menegaskan bahwa ketahanan terhadap) Tj
+T* /F1 10 Tf (ancaman Jurnal Analisis Phishing Berkedok File APK, Rekayasa Sosial, dan Keamanan) Tj
+T* /F1 10 Tf (Perbankan Digital Indonesia menuntut integrasi antara pemantauan berita kerentanan) Tj
+T* /F1 10 Tf (secara real-time, penerapan arsitektur pertahanan berlapis \(defense-in-depth\),) Tj
+T* /F1 10 Tf (disiplin pembaruan keamanan berbasis risiko, pengujian pemulihan berkala, serta) Tj
+T* /F1 10 Tf (koordinasi aktif dengan ekosistem CSIRT dan otoritas keamanan siber terkait.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## DAFTAR PUSTAKA) Tj
+T* /F1 10 Tf ([1] CISA & International Cyber Advisories, 'Threat & Vulnerability Digest \(Nasional) Tj
+T* /F1 10 Tf (\(Indonesia\)\)', 2025-2026.) Tj
+T* /F1 10 Tf ([2] Badan Siber dan Sandi Negara \(BSSN\), 'Laporan Monitoring Keamanan Siber) Tj
+T* /F1 10 Tf (Indonesia & Panduan CSIRT', 2025-2026.) Tj
+T* /F1 10 Tf ([3] NIST, 'Cybersecurity Framework \(CSF\) 2.0 & Computer Security Incident Handling) Tj
+T* /F1 10 Tf (Guide \(SP 800-61\)', 2024.) Tj
+T* /F1 10 Tf ([4] Pemerintah Republik Indonesia, 'UU Nomor 27 Tahun 2022 tentang Pelindungan Data) Tj
+T* /F1 10 Tf (Pribadi \(UU PDP\)', 2022.) Tj
+T* /F1 8.5 Tf (Halaman 3 dari 3) Tj
+ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000128 00000 n 
+0000000198 00000 n 
+0000000273 00000 n 
+0000004077 00000 n 
+0000004213 00000 n 
+0000007988 00000 n 
+0000008124 00000 n 
+0000011084 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+11221
+%%EOF

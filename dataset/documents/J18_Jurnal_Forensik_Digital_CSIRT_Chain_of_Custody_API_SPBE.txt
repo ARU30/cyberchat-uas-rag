@@ -1,0 +1,61 @@
+# Laporan Teknis Prosedur Respons Insiden, Forensik Digital, dan Koordinasi CSIRT
+
+*Jurnal Forensik Digital & Ketahanan Layanan Publik | Vol. 6, No. 4, November 2026, hlm. 221-235 | Penulis: P. Kusumo, A. Wibisono, & D. Rahmawati | Cakupan: Nasional & Internasional | Kode: J18*
+
+## ABSTRAK
+Laporan ini menjelaskan alur praktis penanganan insiden siber dari triase awal hingga pemulihan layanan, prinsip pelestarian barang bukti forensik digital (chain of custody), isolasi host terinfeksi tanpa menghilangkan bukti memori RAM, serta pelaporan terstruktur ke CSIRT.
+
+Penelitian ini mengkaji secara sistematis perkembangan berita insiden keamanan siber nasional & internasional sepanjang periode 2025-2026 melalui pendekatan studi dokumenter lintas buletin advisori internasional (The Hacker News, BleepingComputer, SecurityWeek, Dark Reading, CISA KEV, SANS ISC) dan pemantauan keamanan siber nasional Indonesia (BSSN, CSIRT sektoral, CNN Indonesia Teknologi, CNBC Indonesia Tech, Antara Tekno, detikInet). Hasil kajian merumuskan pemetaan taktik penyerang (TTPs), indikator kompromi dini (IoC/IoA) untuk tim SOC/SIEM, serta kerangka mitigasi defensif berbasis risiko yang dapat langsung diterapkan oleh praktisi, organisasi publik, maupun sektor swasta.
+
+Kata Kunci: Keamanan Siber, Nasional & Internasional, J18, Mitigasi Defensif, Berita Insiden 2025-2026
+
+## 1. PENDAHULUAN DAN LANSKAP ANCAMAN
+Transformasi digital yang semakin luas di sektor pemerintahan, keuangan, kesehatan, telekomunikasi, dan ekonomi digital mendorong peningkatan drastis permukaan serangan (attack surface). Berita keamanan siber aktual selama 2025 hingga 2026 memperlihatkan percepatan siklus eksploitasi kerentanan serta profesionalisasi ekosistem kejahatan siber berbasis layanan (cybercrime-as-a-service). Organisasi tidak lagi cukup mengandalkan pertahanan perimeter tradisional semata, melainkan membutuhkan pemantauan intelijen ancaman (threat intelligence) berkelanjutan yang diterjemahkan langsung ke dalam kontrol teknis dan prosedur tanggap insiden.
+
+Fokus utama artikel jurnal J18 ini adalah membedah dinamika insiden pada topik Laporan Teknis Prosedur Respons Insiden, Forensik Digital, dan Koordinasi CSIRT, mengevaluasi akar penyebab kegagalan pertahanan yang berulang pada kasus nyata, serta menyusun panduan mitigasi terukur yang selaras dengan standar internasional dan regulasi keamanan siber di Indonesia.
+
+## 2. METODOLOGI KAJIAN DAN TEMUAN INSIDEN UTAMA
+Analisis dilakukan dengan menghimpun laporan insiden terverifikasi, catatan kerentanan (CVE), serta pedoman operasional tanggap insiden sepanjang 2025-2026. Temuan empiris utama yang teridentifikasi adalah sebagai berikut:
+- Kesalahan paling umum saat terjadi insiden siber adalah langsung mematikan paksa (hard shutdown) atau memformat ulang server terdampak sehingga seluruh bukti volatil di memori RAM (proses aktif, kunci dekripsi sementara, koneksi jaringan) hilang permanen.
+- Prinsip forensik digital mengutamakan isolasi jaringan (network containment) terlebih dahulu, dilanjutkan pengambilan citra memori (memory dump) dan citra disk bit-by-bit disertai pencatatan hash kriptografis SHA-256 untuk menjaga integritas bukti (chain of custody).
+- Tahapan isolasi (containment), pembersihan akar masalah (eradication), dan pemulihan dari cadangan bersih (recovery) harus memastikan celah masuk awal sudah ditutup sebelum sistem dikembalikan online agar tidak langsung terinfeksi ulang.
+- Dokumentasi pasca-insiden (Lessons Learned) wajib menyusun garis waktu serangan, estimasi dampak, serta daftar perbaikan teknis berbatas waktu.
+- Pelajaran penting dari berbagai insiden siber sektor publik di Indonesia menegaskan bahwa konsolidasi layanan digital pemerintah wajib dibarengi arsitektur cadangan data (backup) terisolasi dan Disaster Recovery Center (DRC) yang aktif diuji.
+- Keberadaan satu titik kegagalan (single point of failure) tanpa backup immutable dapat melumpuhkan banyak layanan administrasi warga secara serentak apabila terjadi serangan ransomware.
+- Sebagian besar aplikasi seluler dan layanan digital modern mengandalkan REST atau GraphQL API, sehingga celah otorisasi API (BOLA/IDOR) menjadi penyebab utama kebocoran data berskala besar.
+- Celah BOLA terjadi ketika endpoint seperti `/api/v1/orders/{id}` hanya memeriksa apakah pengguna sudah login, tanpa memverifikasi apakah `user_id` tersebut benar pemilik objek yang diminta.
+
+## 3. KRONOLOGI PERKEMBANGAN TREN 2025-2026
+Perkembangan berita dan pola serangan pada domain ini mengalami evolusi signifikan dari kuartal ke kuartal:
+- 2025-2026: Peningkatan standarisasi format pertukaran indikator ancaman (STIX/TAXII dan MISP) antar-CSIRT di Indonesia dan kawasan ASEAN untuk mempercepat pemblokiran IOC lintas organisasi.
+
+Temuan lintas wilayah menegaskan adanya efek rambatan cepat (spillover effect): teknik eksploitasi atau skema penipuan siber yang pertama kali dilaporkan pada media keamanan siber global lazimnya segera diadaptasi ke konteks lokal Indonesia dalam hitungan hari hingga beberapa pekan. Oleh sebab itu, keterpaduan pemantauan sumber berita internasional dan nasional menjadi syarat mutlak kesiapsiagaan siber.
+
+## 4. INDIKATOR DETEKSI SOC/SIEM DAN STRATEGI MITIGASI DEFENSIF
+### 4.1 Indikator Deteksi Dini (SOC / SIEM / EDR)
+Tim Security Operations Center (SOC) dan administrator sistem disarankan memantau indikator anomali berikut:
+- Adanya artefak persistence seperti scheduled task baru, layanan sistem mencurigakan, atau kunci SSH tak dikenal di `~/.ssh/authorized_keys`.
+- Perbedaan mencolok antara waktu modifikasi berkas (timestomping) dengan catatan log sistem.
+- Munculnya akun baru pada Active Directory atau database segera sebelum lonjakan aktivitas enkripsi/ekspor data.
+
+### 4.2 Rekomendasi Mitigasi Teknis & Organisasional
+Berdasarkan evaluasi efektivitas pertahanan pada studi kasus insiden 2025-2026, langkah mitigasi prioritas yang direkomendasikan meliputi:
+- Isolasi host terindikasi dari jaringan tanpa langsung mematikan daya agar tim forensik dapat menangkap artefak memori RAM.
+- Simpan salinan forensik pada media read-only dengan verifikasi hash SHA-256 dan dokumentasikan setiap serah terima bukti (chain of custody).
+- Lakukan reset kredensial massal (termasuk reset ganda akun krbtgt pada kompromi Active Directory) dan tutup kerentanan awal sebelum pemulihan dari backup immutable.
+- Bangun arsitektur backup 3-2-1-1-0 terpisah secara fisik dan logis serta jalankan simulasi failover DRC secara periodik.
+- Terapkan Privileged Access Management (PAM) dengan akses sementara (just-in-time) dan pencatatan sesi penuh untuk administrator maupun vendor pihak ketiga.
+- Lakukan validasi otorisasi kepemilikan objek di sisi server pada setiap pemanggilan data dan gunakan UUID acak sebagai lapisan tambahan.
+- Tetapkan daftar putih algoritma JWT di server, batasi umur access token (misal 15 menit) dengan rotasi refresh token, serta simpan sesi web pada cookie HttpOnly + Secure + SameSite.
+
+## 5. KEPATUHAN REGULASI DAN KESIMPULAN
+Integritas bukti forensik digital yang memenuhi kaidah chain of custody sangat menentukan keabsahan alat bukti elektronik sesuai UU ITE serta pelaporan resmi kepada BSSN/CSIRT dan kepolisian.
+
+Sebagai kesimpulan, penelitian pada jurnal J18 menegaskan bahwa ketahanan terhadap ancaman Laporan Teknis Prosedur Respons Insiden, Forensik Digital, dan Koordinasi CSIRT menuntut integrasi antara pemantauan berita kerentanan secara real-time, penerapan arsitektur pertahanan berlapis (defense-in-depth), disiplin pembaruan keamanan berbasis risiko, pengujian pemulihan berkala, serta koordinasi aktif dengan ekosistem CSIRT dan otoritas keamanan siber terkait.
+
+## DAFTAR PUSTAKA
+[1] CISA & International Cyber Advisories, 'Threat & Vulnerability Digest (Nasional & Internasional)', 2025-2026.
+[2] Badan Siber dan Sandi Negara (BSSN), 'Laporan Monitoring Keamanan Siber Indonesia & Panduan CSIRT', 2025-2026.
+[3] NIST, 'Cybersecurity Framework (CSF) 2.0 & Computer Security Incident Handling Guide (SP 800-61)', 2024.
+[4] Pemerintah Republik Indonesia, 'UU Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP)', 2022.
+

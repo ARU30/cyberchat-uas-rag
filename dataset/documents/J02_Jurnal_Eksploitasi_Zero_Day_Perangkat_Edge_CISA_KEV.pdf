@@ -1,0 +1,202 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 3702 >>
+stream
+BT
+/F1 10 Tf
+48 760 Td
+14 TL
+/F2 10.5 Tf (JURNAL EKSPLOITASI ZERO-DAY PERANGKAT EDGE, KATALOG CISA KEV, DAN PATCHING) Tj
+T* /F2 10.5 Tf (BERBASIS RISIKO) Tj
+T* /F1 10 Tf (------------------------------------------------------------------------------) Tj
+T* /F1 10 Tf (International Journal of Cyber Threat Intelligence \(IJCTI\) | Vol. 11, No. 2,) Tj
+T* /F1 10 Tf (Februari 2026, hlm. 15-28 | Penulis: D. Kusuma & M. Rahman | Cakupan:) Tj
+T* /F1 10 Tf (Internasional | Kode: J02) Tj
+T* /F1 10 Tf (==============================================================================) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## ABSTRAK) Tj
+T* /F1 10 Tf (Artikel ini mengkaji tren eksploitasi kerentanan zero-day pada perangkat jaringan) Tj
+T* /F1 10 Tf (tepi \(edge devices\) seperti VPN gateway, firewall, dan sistem Managed File Transfer) Tj
+T* /F1 10 Tf (\(MFT\) berdasarkan katalog CISA Known Exploited Vulnerabilities \(KEV\), di mana waktu) Tj
+T* /F1 10 Tf (menuju eksploitasi \(time-to-exploit\) menyusut di bawah 48 jam.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (Penelitian ini mengkaji secara sistematis perkembangan berita insiden keamanan siber) Tj
+T* /F1 10 Tf (internasional sepanjang periode 2025-2026 melalui pendekatan studi dokumenter lintas) Tj
+T* /F1 10 Tf (buletin advisori internasional \(The Hacker News, BleepingComputer, SecurityWeek,) Tj
+T* /F1 10 Tf (Dark Reading, CISA KEV, SANS ISC\) dan pemantauan keamanan siber nasional Indonesia) Tj
+T* /F1 10 Tf (\(BSSN, CSIRT sektoral, CNN Indonesia Teknologi, CNBC Indonesia Tech, Antara Tekno,) Tj
+T* /F1 10 Tf (detikInet\). Hasil kajian merumuskan pemetaan taktik penyerang \(TTPs\), indikator) Tj
+T* /F1 10 Tf (kompromi dini \(IoC/IoA\) untuk tim SOC/SIEM, serta kerangka mitigasi defensif) Tj
+T* /F1 10 Tf (berbasis risiko yang dapat langsung diterapkan oleh praktisi, organisasi publik,) Tj
+T* /F1 10 Tf (maupun sektor swasta.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (Kata Kunci: Keamanan Siber, Internasional, J02, Mitigasi Defensif, Berita Insiden) Tj
+T* /F1 10 Tf (2025-2026) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## 1. PENDAHULUAN DAN LANSKAP ANCAMAN) Tj
+T* /F1 10 Tf (Transformasi digital yang semakin luas di sektor pemerintahan, keuangan, kesehatan,) Tj
+T* /F1 10 Tf (telekomunikasi, dan ekonomi digital mendorong peningkatan drastis permukaan serangan) Tj
+T* /F1 10 Tf (\(attack surface\). Berita keamanan siber aktual selama 2025 hingga 2026) Tj
+T* /F1 10 Tf (memperlihatkan percepatan siklus eksploitasi kerentanan serta profesionalisasi) Tj
+T* /F1 10 Tf (ekosistem kejahatan siber berbasis layanan \(cybercrime-as-a-service\). Organisasi) Tj
+T* /F1 10 Tf (tidak lagi cukup mengandalkan pertahanan perimeter tradisional semata, melainkan) Tj
+T* /F1 10 Tf (membutuhkan pemantauan intelijen ancaman \(threat intelligence\) berkelanjutan yang) Tj
+T* /F1 10 Tf (diterjemahkan langsung ke dalam kontrol teknis dan prosedur tanggap insiden.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (Fokus utama artikel jurnal J02 ini adalah membedah dinamika insiden pada topik) Tj
+T* /F1 10 Tf (Jurnal Eksploitasi Zero-Day Perangkat Edge, Katalog CISA KEV, dan Patching Berbasis) Tj
+T* /F1 10 Tf (Risiko, mengevaluasi akar penyebab kegagalan pertahanan yang berulang pada kasus) Tj
+T* /F1 10 Tf (nyata, serta menyusun panduan mitigasi terukur yang selaras dengan standar) Tj
+T* /F1 10 Tf (internasional dan regulasi keamanan siber di Indonesia.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## 2. METODOLOGI KAJIAN DAN TEMUAN INSIDEN UTAMA) Tj
+T* /F1 10 Tf (Analisis dilakukan dengan menghimpun laporan insiden terverifikasi, catatan) Tj
+T* /F1 10 Tf (kerentanan \(CVE\), serta pedoman operasional tanggap insiden sepanjang 2025-2026.) Tj
+T* /F1 8.5 Tf (Halaman 1 dari 3) Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 3774 >>
+stream
+BT
+/F1 10 Tf
+48 760 Td
+14 TL
+/F1 10 Tf (Temuan empiris utama yang teridentifikasi adalah sebagai berikut:) Tj
+T* /F1 10 Tf (- Laporan intelijen ancaman global 2025-2026 mencatat bahwa lebih dari sepertiga) Tj
+T* /F1 10 Tf (akses awal intrusi korporasi berasal dari eksploitasi kerentanan perangkat edge) Tj
+T* /F1 10 Tf (seperti gateway VPN, firewall perimeter, load balancer, dan aplikasi MFT.) Tj
+T* /F1 10 Tf (- Katalog CISA Known Exploited Vulnerabilities \(KEV\) menjadi rujukan utama) Tj
+T* /F1 10 Tf (internasional untuk memprioritaskan penambalan CVE yang telah terbukti dieksploitasi) Tj
+T* /F1 10 Tf (secara aktif di lapangan.) Tj
+T* /F1 10 Tf (- Rata-rata time-to-exploit \(jeda antara pengumuman CVE hingga serangan massal) Tj
+T* /F1 10 Tf (terotomatisasi\) menyusut drastis hingga kurang dari 48 jam, bahkan beberapa) Tj
+T* /F1 10 Tf (kerentanan sudah dieksploitasi sebagai zero-day sebelum patch resmi dirilis.) Tj
+T* /F1 10 Tf (- Perangkat edge sering menjadi titik buta keamanan \(blind spot\) karena sebagian) Tj
+T* /F1 10 Tf (besar tidak dapat dipasangi agen EDR konvensional sehingga webshell dan backdoor) Tj
+T* /F1 10 Tf (dapat bertahan lama tanpa terdeteksi.) Tj
+T* /F1 10 Tf (- Kerentanan authentication bypass dan command injection pada antarmuka manajemen) Tj
+T* /F1 10 Tf (web yang terekspos ke internet menduduki porsi terbesar insiden kritis berperingkat) Tj
+T* /F1 10 Tf (CVSS 9.0 ke atas.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## 3. KRONOLOGI PERKEMBANGAN TREN 2025-2026) Tj
+T* /F1 10 Tf (Perkembangan berita dan pola serangan pada domain ini mengalami evolusi signifikan) Tj
+T* /F1 10 Tf (dari kuartal ke kuartal:) Tj
+T* /F1 10 Tf (- Awal 2025: Gelombang eksploitasi zero-day pada perangkat SSL VPN dan appliance) Tj
+T* /F1 10 Tf (firewall mendorong CISA menerbitkan arahan darurat pemutusan antarmuka manajemen) Tj
+T* /F1 10 Tf (publik.) Tj
+T* /F1 10 Tf (- Pertengahan 2025: Kelompok pemeras memanfaatkan kerentanan transfer file korporasi) Tj
+T* /F1 10 Tf (\(MFT\) untuk mengunduh jutaan arsip pelanggan secara massal dalam satu akhir pekan.) Tj
+T* /F1 10 Tf (- 2026: Adopsi Risk-Based Vulnerability Management \(RBVM\) yang memadukan skor CVSS,) Tj
+T* /F1 10 Tf (skor probabilitas eksploitasi EPSS, dan status CISA KEV sebagai standar prioritas) Tj
+T* /F1 10 Tf (patch 24-72 jam.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (Temuan lintas wilayah menegaskan adanya efek rambatan cepat \(spillover effect\):) Tj
+T* /F1 10 Tf (teknik eksploitasi atau skema penipuan siber yang pertama kali dilaporkan pada media) Tj
+T* /F1 10 Tf (keamanan siber global lazimnya segera diadaptasi ke konteks lokal Indonesia dalam) Tj
+T* /F1 10 Tf (hitungan hari hingga beberapa pekan. Oleh sebab itu, keterpaduan pemantauan sumber) Tj
+T* /F1 10 Tf (berita internasional dan nasional menjadi syarat mutlak kesiapsiagaan siber.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## 4. INDIKATOR DETEKSI SOC/SIEM DAN STRATEGI MITIGASI DEFENSIF) Tj
+T* /F1 10 Tf (### 4.1 Indikator Deteksi Dini \(SOC / SIEM / EDR\)) Tj
+T* /F1 10 Tf (Tim Security Operations Center \(SOC\) dan administrator sistem disarankan memantau) Tj
+T* /F1 10 Tf (indikator anomali berikut:) Tj
+T* /F1 10 Tf (- Kemunculan file skrip baru atau modifikasi file konfigurasi pada partisi web) Tj
+T* /F1 10 Tf (appliance VPN/firewall di luar jadwal pemeliharaan.) Tj
+T* /F1 10 Tf (- Permintaan HTTP POST anomali pada endpoint manajemen/login diikuti eksekusi proses) Tj
+T* /F1 10 Tf (shell dari layanan daemon web.) Tj
+T* /F1 10 Tf (- Koneksi keluar \(reverse shell / beacon\) dari perangkat firewall atau gateway VPN) Tj
+T* /F1 10 Tf (menuju alamat IP asing yang tidak dikenal.) Tj
+T* /F1 10 Tf (- Kegagalan verifikasi integritas firmware atau ketidakcocokan hash berkas sistem) Tj
+T* /F1 8.5 Tf (Halaman 2 dari 3) Tj
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 2864 >>
+stream
+BT
+/F1 10 Tf
+48 760 Td
+14 TL
+/F1 10 Tf (pada perangkat jaringan tepi.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (### 4.2 Rekomendasi Mitigasi Teknis & Organisasional) Tj
+T* /F1 10 Tf (Berdasarkan evaluasi efektivitas pertahanan pada studi kasus insiden 2025-2026,) Tj
+T* /F1 10 Tf (langkah mitigasi prioritas yang direkomendasikan meliputi:) Tj
+T* /F1 10 Tf (- Pantau katalog CISA KEV dan advisori vendor setiap hari; tetapkan SLA penambalan) Tj
+T* /F1 10 Tf (darurat maksimal 24-48 jam untuk kerentanan perangkat edge terekspos internet.) Tj
+T* /F1 10 Tf (- Pisahkan sepenuhnya antarmuka administrasi \(management plane\) ke jaringan) Tj
+T* /F1 10 Tf (manajemen internal terisolasi dan jangan pernah mengeksposnya ke internet publik.) Tj
+T* /F1 10 Tf (- Terapkan virtual patching sementara melalui WAF/IPS saat patch resmi vendor belum) Tj
+T* /F1 10 Tf (tersedia, disertai audit log retrospektif untuk mengecek indikasi kompromi) Tj
+T* /F1 10 Tf (sebelumnya.) Tj
+T* /F1 10 Tf (- Lakukan rotasi seluruh kredensial, kunci API, dan sertifikat yang tersimpan di) Tj
+T* /F1 10 Tf (perangkat edge apabila terindikasi pernah terekspos celah zero-day.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## 5. KEPATUHAN REGULASI DAN KESIMPULAN) Tj
+T* /F1 10 Tf (Organisasi infrastruktur informasi vital \(IIV\) di Indonesia maupun standar) Tj
+T* /F1 10 Tf (internasional NIST CSF 2.0 menempatkan manajemen kerentanan perangkat tepi dan) Tj
+T* /F1 10 Tf (pencatatan inventaris aset terekspos internet \(Attack Surface Management\) sebagai) Tj
+T* /F1 10 Tf (kewajiban tata kelola keamanan berkelanjutan.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (Sebagai kesimpulan, penelitian pada jurnal J02 menegaskan bahwa ketahanan terhadap) Tj
+T* /F1 10 Tf (ancaman Jurnal Eksploitasi Zero-Day Perangkat Edge, Katalog CISA KEV, dan Patching) Tj
+T* /F1 10 Tf (Berbasis Risiko menuntut integrasi antara pemantauan berita kerentanan secara real-) Tj
+T* /F1 10 Tf (time, penerapan arsitektur pertahanan berlapis \(defense-in-depth\), disiplin) Tj
+T* /F1 10 Tf (pembaruan keamanan berbasis risiko, pengujian pemulihan berkala, serta koordinasi) Tj
+T* /F1 10 Tf (aktif dengan ekosistem CSIRT dan otoritas keamanan siber terkait.) Tj
+T* /F1 10 Tf () Tj
+T* /F1 10 Tf (## DAFTAR PUSTAKA) Tj
+T* /F1 10 Tf ([1] CISA & International Cyber Advisories, 'Threat & Vulnerability Digest) Tj
+T* /F1 10 Tf (\(Internasional\)', 2025-2026.) Tj
+T* /F1 10 Tf ([2] Badan Siber dan Sandi Negara \(BSSN\), 'Laporan Monitoring Keamanan Siber) Tj
+T* /F1 10 Tf (Indonesia & Panduan CSIRT', 2025-2026.) Tj
+T* /F1 10 Tf ([3] NIST, 'Cybersecurity Framework \(CSF\) 2.0 & Computer Security Incident Handling) Tj
+T* /F1 10 Tf (Guide \(SP 800-61\)', 2024.) Tj
+T* /F1 10 Tf ([4] Pemerintah Republik Indonesia, 'UU Nomor 27 Tahun 2022 tentang Pelindungan Data) Tj
+T* /F1 10 Tf (Pribadi \(UU PDP\)', 2022.) Tj
+T* /F1 8.5 Tf (Halaman 3 dari 3) Tj
+ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000128 00000 n 
+0000000198 00000 n 
+0000000273 00000 n 
+0000004027 00000 n 
+0000004163 00000 n 
+0000007989 00000 n 
+0000008125 00000 n 
+0000011041 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+11178
+%%EOF

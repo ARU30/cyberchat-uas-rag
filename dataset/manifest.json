@@ -1,0 +1,201 @@
+{
+  "domain": "20 Jurnal Penelitian & Berita Insiden Keamanan Siber Nasional (Indonesia) dan Internasional",
+  "live_rss_feeds": "16 feed RSS/Atom (9 Internasional + 7 Nasional Indonesia, auto-sync tiap 6 jam)",
+  "total_documents": 20,
+  "total_words": 17863,
+  "formats": {
+    "pdf": 12,
+    "docx": 4,
+    "md": 1,
+    "txt": 1,
+    "csv": 2
+  },
+  "qa_benchmark_count": 20,
+  "qa_breakdown": {
+    "single_hop": 10,
+    "multi_hop": 5,
+    "out_of_domain": 5
+  },
+  "documents": [
+    {
+      "code": "J01",
+      "file": "J01_Jurnal_Ransomware_Double_Extortion_Backup_32110.pdf",
+      "format": "pdf",
+      "region": "Nasional & Internasional",
+      "journal": "Jurnal Ketahanan Siber Nasional (JKSN)",
+      "title": "Jurnal Analisis Tren Ransomware Pemerasan Ganda dan Strategi Backup 3-2-1-1-0 (2025-2026)",
+      "words": 990
+    },
+    {
+      "code": "J02",
+      "file": "J02_Jurnal_Eksploitasi_Zero_Day_Perangkat_Edge_CISA_KEV.pdf",
+      "format": "pdf",
+      "region": "Internasional",
+      "journal": "International Journal of Cyber Threat Intelligence (IJCTI)",
+      "title": "Jurnal Eksploitasi Zero-Day Perangkat Edge, Katalog CISA KEV, dan Patching Berbasis Risiko",
+      "words": 936
+    },
+    {
+      "code": "J03",
+      "file": "J03_Jurnal_Phishing_APK_SMS_OTP_Perbankan_Indonesia.pdf",
+      "format": "pdf",
+      "region": "Nasional (Indonesia)",
+      "journal": "Jurnal Keamanan Informasi & Transaksi Digital (JKITD)",
+      "title": "Jurnal Analisis Phishing Berkedok File APK, Rekayasa Sosial, dan Keamanan Perbankan Digital Indonesia",
+      "words": 939
+    },
+    {
+      "code": "J04",
+      "file": "J04_Jurnal_Software_Supply_Chain_CICD_SBOM_Global.pdf",
+      "format": "pdf",
+      "region": "Internasional",
+      "journal": "Journal of Secure Software Engineering & DevSecOps",
+      "title": "Jurnal Serangan Rantai Pasok Perangkat Lunak (Software Supply Chain) dan Keamanan Pipeline CI/CD",
+      "words": 894
+    },
+    {
+      "code": "J05",
+      "file": "J05_Jurnal_Keamanan_Cloud_SSRF_IMDSv2_Zero_Trust.pdf",
+      "format": "pdf",
+      "region": "Internasional",
+      "journal": "International Journal of Cloud & Network Defense",
+      "title": "Jurnal Keamanan Cloud, Eksploitasi SSRF Metadata (IMDSv2), dan Arsitektur Zero Trust",
+      "words": 920
+    },
+    {
+      "code": "J06",
+      "file": "J06_Jurnal_Tata_Kelola_UU_PDP_BSSN_CSIRT_Indonesia.pdf",
+      "format": "pdf",
+      "region": "Nasional (Indonesia)",
+      "journal": "Jurnal Regulasi & Tata Kelola Siber Indonesia (JRTSI)",
+      "title": "Jurnal Tata Kelola Keamanan Siber Nasional: Implementasi UU PDP, Peran BSSN, dan Ekosistem CSIRT",
+      "words": 950
+    },
+    {
+      "code": "J07",
+      "file": "J07_Jurnal_Pemantauan_CVE_Kritis_CISA_KEV_2026.pdf",
+      "format": "pdf",
+      "region": "Internasional",
+      "journal": "Journal of Vulnerability Management & Patch Engineering",
+      "title": "Buletin Berita Internasional: Pembaruan Katalog CISA KEV dan CVE Kritis yang Aktif Dieksploitasi 2026",
+      "words": 817
+    },
+    {
+      "code": "J08",
+      "file": "J08_Jurnal_Ransomware_Sektor_Kesehatan_Energi_OT_Global.pdf",
+      "format": "pdf",
+      "region": "Internasional",
+      "journal": "International Review of Critical Infrastructure Protection",
+      "title": "Berita Internasional: Dampak Ransomware pada Sektor Kesehatan, Energi, dan Infrastruktur Kritis Global",
+      "words": 816
+    },
+    {
+      "code": "J09",
+      "file": "J09_Jurnal_Spionase_Siber_APT_Telekomunikasi_LotL.pdf",
+      "format": "pdf",
+      "region": "Internasional",
+      "journal": "Journal of Network Security & Threat Hunting",
+      "title": "Berita Internasional: Kampanye Spionase Siber (APT) Menargetkan Operator Telekomunikasi dan Diplomasi",
+      "words": 796
+    },
+    {
+      "code": "J10",
+      "file": "J10_Jurnal_Keamanan_Container_Docker_Kubernetes_Cloud.pdf",
+      "format": "pdf",
+      "region": "Internasional",
+      "journal": "Journal of Cloud-Native Security & Orchestration",
+      "title": "Berita Internasional: Ancaman Keamanan Container Docker, Kubernetes, dan Pengerasan Cloud-Native",
+      "words": 804
+    },
+    {
+      "code": "J11",
+      "file": "J11_Jurnal_Monitoring_Anomali_Trafik_Siber_BSSN_CMS.pdf",
+      "format": "pdf",
+      "region": "Nasional (Indonesia)",
+      "journal": "Jurnal Sistem Informasi & Keamanan Jaringan (JSIKJ)",
+      "title": "Berita Nasional: Pemantauan Anomali Trafik Siber Indonesia dan Peringatan Dini BSSN",
+      "words": 845
+    },
+    {
+      "code": "J12",
+      "file": "J12_Jurnal_Keamanan_Fintech_QRIS_Perbankan_Digital_ID.pdf",
+      "format": "pdf",
+      "region": "Nasional (Indonesia)",
+      "journal": "Jurnal Teknologi Finansial & Keamanan Digital Indonesia",
+      "title": "Berita Nasional: Keamanan Siber Fintech, Dompet Digital, QRIS, dan Perbankan Digital Indonesia",
+      "words": 838
+    },
+    {
+      "code": "J13",
+      "file": "J13_Jurnal_Kebocoran_Data_Layanan_Publik_IDOR_AES256.docx",
+      "format": "docx",
+      "region": "Nasional (Indonesia)",
+      "journal": "Jurnal Tata Kelola SPBE & Pelindungan Data (JTSPD)",
+      "title": "Analisis Kasus Kebocoran Data Layanan Publik dan Sektor Kesehatan di Indonesia",
+      "words": 882
+    },
+    {
+      "code": "J14",
+      "file": "J14_Jurnal_Serangan_DDoS_Terabit_Botnet_IoT_Global.docx",
+      "format": "docx",
+      "region": "Internasional & Nasional",
+      "journal": "Journal of Internet Infrastructure & DDoS Mitigation",
+      "title": "Analisis Gelombang Serangan DDoS Skala Terabit dan Eksploitasi Botnet Perangkat IoT",
+      "words": 844
+    },
+    {
+      "code": "J15",
+      "file": "J15_Jurnal_Ancaman_AI_Deepfake_BEC_Prompt_Injection.docx",
+      "format": "docx",
+      "region": "Internasional & Nasional",
+      "journal": "Journal of AI Security & Digital Fraud Prevention",
+      "title": "Analisis Ancaman AI Generatif: Deepfake CEO Fraud, Business Email Compromise, dan Prompt Injection",
+      "words": 882
+    },
+    {
+      "code": "J16",
+      "file": "J16_Jurnal_Malware_Infostealer_Lumma_ClickFix_Session.docx",
+      "format": "docx",
+      "region": "Internasional & Nasional",
+      "journal": "International Journal of Malware Analysis & Endpoint Defense",
+      "title": "Analisis Malware Infostealer (Lumma, RedLine, Vidar) dan Pembajakan Cookie Sesi Pasca-MFA",
+      "words": 882
+    },
+    {
+      "code": "J17",
+      "file": "J17_Jurnal_Operasi_SOC_SIEM_Dwell_Time_NIST_SP800_61.md",
+      "format": "md",
+      "region": "Internasional & Nasional",
+      "journal": "Journal of Security Operations & Incident Detection",
+      "title": "Analisis Operasi SOC, Korelasi Log SIEM, Pengurangan Dwell Time, dan Respons Insiden NIST SP 800-61",
+      "words": 901
+    },
+    {
+      "code": "J18",
+      "file": "J18_Jurnal_Forensik_Digital_CSIRT_Chain_of_Custody_API_SPBE.txt",
+      "format": "txt",
+      "region": "Nasional & Internasional",
+      "journal": "Jurnal Forensik Digital & Ketahanan Layanan Publik",
+      "title": "Laporan Teknis Prosedur Respons Insiden, Forensik Digital, dan Koordinasi CSIRT",
+      "words": 1007
+    },
+    {
+      "code": "J19",
+      "file": "J19_Dataset_Berita_Insiden_Keamanan_Siber_Nasional_2025_2026.csv",
+      "format": "csv",
+      "region": "Nasional (Indonesia)",
+      "journal": "Dataset Berita Insiden Terstruktur",
+      "title": "Kompilasi Berita Insiden Keamanan Siber Nasional Indonesia (15 Kasus 2025-2026)",
+      "words": 973
+    },
+    {
+      "code": "J20",
+      "file": "J20_Dataset_Berita_Insiden_Keamanan_Siber_Internasional_2025_2026.csv",
+      "format": "csv",
+      "region": "Internasional",
+      "journal": "Dataset Berita Insiden Terstruktur",
+      "title": "Kompilasi Berita Insiden Keamanan Siber Internasional & CVE Kritis (15 Kasus 2025-2026)",
+      "words": 947
+    }
+  ]
+}
